@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-11-29T14:35:34+00:00",
+ "generated_at": "2026-11-29T23:22:48+00:00",
  "source": "OTOMOTO (scraper)",
- "count": 64,
+ "count": 65,
  "cost_model": {
   "baza": 4653,
   "lpg": 5000
@@ -122,6 +122,42 @@
    "missing_since": "2026-10-21T10:38:18+00:00"
   },
   {
+   "id": "oto-6151947999",
+   "src": "OTOMOTO",
+   "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6IkVHJ.html",
+   "title": "Toyota Prius (Hybrid)",
+   "model": "Prius",
+   "price": 25000,
+   "year": 2014,
+   "mileage": 277000,
+   "fuel": "hybrid",
+   "lpg": true,
+   "city": "",
+   "region": "",
+   "dist_km": null,
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImRmcGc1cHQxMXB4MzItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.W7V4m9-Gz1Y7SefNzHNT8l4bpUIkp5EB-VdwIof2JL8/image;s=400x300",
+   "created": "2026-11-29T20:04:27Z",
+   "valid_to": null,
+   "business": false,
+   "koszt": {
+    "koszt": 29653,
+    "lpg_doliczone": 0,
+    "r48": [
+     740,
+     815,
+     865
+    ],
+    "r60": [
+     617,
+     679,
+     721
+    ]
+   },
+   "budget": "in",
+   "first_seen": "2026-11-29T23:22:48+00:00",
+   "last_seen": "2026-11-29T23:22:48+00:00"
+  },
+  {
    "id": "oto-6151943159",
    "src": "OTOMOTO",
    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6IkWrF.html",
@@ -155,7 +191,8 @@
    },
    "budget": "in",
    "first_seen": "2026-11-29T14:35:34+00:00",
-   "last_seen": "2026-11-29T14:35:34+00:00"
+   "last_seen": "2026-11-29T23:22:48+00:00",
+   "prev_price": null
   },
   {
    "id": "oto-6148525693",
@@ -191,9 +228,8 @@
    },
    "budget": "in",
    "first_seen": "2026-10-17T19:46:45+00:00",
-   "last_seen": "2026-11-28T22:59:58+00:00",
-   "prev_price": 19900,
-   "missing_since": "2026-11-29T14:35:34+00:00"
+   "last_seen": "2026-11-29T23:22:48+00:00",
+   "prev_price": 19900
   },
   {
    "id": "oto-6151143831",
@@ -494,7 +530,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-26T15:49:08+00:00",
-   "last_seen": "2026-11-29T14:35:34+00:00",
+   "last_seen": "2026-11-29T23:22:48+00:00",
    "prev_price": null
   },
   {
@@ -531,7 +567,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-15T13:00:24+00:00",
-   "last_seen": "2026-11-29T14:35:34+00:00",
+   "last_seen": "2026-11-29T23:22:48+00:00",
    "prev_price": null
   },
   {
@@ -568,7 +604,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-25T16:05:49+00:00",
-   "last_seen": "2026-11-29T14:35:34+00:00",
+   "last_seen": "2026-11-29T23:22:48+00:00",
    "prev_price": null
   },
   {
@@ -870,7 +906,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-28T14:33:39+00:00",
-   "last_seen": "2026-11-29T14:35:34+00:00",
+   "last_seen": "2026-11-29T23:22:48+00:00",
    "prev_price": null
   },
   {
@@ -907,7 +943,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-18T23:38:26+00:00",
-   "last_seen": "2026-11-29T14:35:34+00:00",
+   "last_seen": "2026-11-29T23:22:48+00:00",
    "prev_price": null
   },
   {
@@ -944,7 +980,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-18T23:38:26+00:00",
-   "last_seen": "2026-11-29T14:35:34+00:00",
+   "last_seen": "2026-11-29T23:22:48+00:00",
    "prev_price": null
   },
   {
@@ -1436,7 +1472,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-27T01:12:46+00:00",
-   "last_seen": "2026-11-29T14:35:34+00:00",
+   "last_seen": "2026-11-29T23:22:48+00:00",
    "prev_price": null
   },
   {
@@ -1587,7 +1623,8 @@
    "budget": "near",
    "first_seen": "2026-10-30T21:45:06+00:00",
    "last_seen": "2026-11-29T14:35:34+00:00",
-   "prev_price": null
+   "prev_price": null,
+   "missing_since": "2026-11-29T23:22:48+00:00"
   },
   {
    "id": "oto-6151741095",
@@ -2041,7 +2078,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-19T14:44:21+00:00",
-   "last_seen": "2026-11-29T14:35:34+00:00",
+   "last_seen": "2026-11-29T23:22:48+00:00",
    "prev_price": null
   },
   {
@@ -2078,7 +2115,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-13T13:28:31+00:00",
-   "last_seen": "2026-11-29T14:35:34+00:00",
+   "last_seen": "2026-11-29T23:22:48+00:00",
    "prev_price": 22800
   },
   {
@@ -2115,7 +2152,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-09T14:22:52+00:00",
-   "last_seen": "2026-11-29T14:35:34+00:00",
+   "last_seen": "2026-11-29T23:22:48+00:00",
    "prev_price": 26900
   },
   {
@@ -2152,7 +2189,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-16T14:02:27+00:00",
-   "last_seen": "2026-11-29T14:35:34+00:00",
+   "last_seen": "2026-11-29T23:22:48+00:00",
    "prev_price": null
   },
   {
