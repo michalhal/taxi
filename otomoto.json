@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-11-29T23:22:48+00:00",
+ "generated_at": "2026-11-30T17:28:31+00:00",
  "source": "OTOMOTO (scraper)",
  "count": 65,
  "cost_model": {
@@ -155,7 +155,8 @@
    },
    "budget": "in",
    "first_seen": "2026-11-29T23:22:48+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00"
+   "last_seen": "2026-11-30T17:28:31+00:00",
+   "prev_price": null
   },
   {
    "id": "oto-6151943159",
@@ -191,7 +192,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-29T14:35:34+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00",
+   "last_seen": "2026-11-30T17:28:31+00:00",
    "prev_price": null
   },
   {
@@ -209,7 +210,7 @@
    "region": "",
    "dist_km": null,
    "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Imo3bm9oY3FrdGozbS1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0.IDTaOMO2zb7nNKL8PiO8fjx0hQZC7E4saDgvTD5n4k8/image;s=400x300",
-   "created": "2026-11-23T08:47:00Z",
+   "created": "2026-11-30T08:47:00Z",
    "valid_to": null,
    "business": false,
    "koszt": {
@@ -228,7 +229,7 @@
    },
    "budget": "in",
    "first_seen": "2026-10-17T19:46:45+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00",
+   "last_seen": "2026-11-30T17:28:31+00:00",
    "prev_price": 19900
   },
   {
@@ -530,7 +531,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-26T15:49:08+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00",
+   "last_seen": "2026-11-30T17:28:31+00:00",
    "prev_price": null
   },
   {
@@ -567,7 +568,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-15T13:00:24+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00",
+   "last_seen": "2026-11-30T17:28:31+00:00",
    "prev_price": null
   },
   {
@@ -604,7 +605,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-25T16:05:49+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00",
+   "last_seen": "2026-11-30T17:28:31+00:00",
    "prev_price": null
   },
   {
@@ -906,7 +907,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-28T14:33:39+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00",
+   "last_seen": "2026-11-30T17:28:31+00:00",
    "prev_price": null
   },
   {
@@ -915,7 +916,7 @@
    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6Ik9Ch.html",
    "title": "Toyota Prius 1.8 HSD Active",
    "model": "Prius",
-   "price": 22000,
+   "price": 19000,
    "year": 2010,
    "mileage": 341532,
    "fuel": "hybrid",
@@ -928,23 +929,23 @@
    "valid_to": null,
    "business": false,
    "koszt": {
-    "koszt": 26653,
+    "koszt": 23653,
     "lpg_doliczone": 0,
     "r48": [
+     590,
      665,
-     740,
-     790
+     715
     ],
     "r60": [
+     492,
      554,
-     617,
-     658
+     596
     ]
    },
    "budget": "in",
    "first_seen": "2026-11-18T23:38:26+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00",
-   "prev_price": null
+   "last_seen": "2026-11-30T17:28:31+00:00",
+   "prev_price": 22000
   },
   {
    "id": "oto-6151759423",
@@ -980,7 +981,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-18T23:38:26+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00",
+   "last_seen": "2026-11-30T17:28:31+00:00",
    "prev_price": null
   },
   {
@@ -1472,7 +1473,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-27T01:12:46+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00",
+   "last_seen": "2026-11-30T17:28:31+00:00",
    "prev_price": null
   },
   {
@@ -1589,6 +1590,43 @@
    "missing_since": "2026-10-17T19:46:45+00:00"
   },
   {
+   "id": "oto-6151741095",
+   "src": "OTOMOTO",
+   "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6Ik4Sz.html",
+   "title": "Toyota Prius 1.8 HSD Premium",
+   "model": "Prius",
+   "price": 26900,
+   "year": 2011,
+   "mileage": 299317,
+   "fuel": "hybrid",
+   "lpg": false,
+   "city": "",
+   "region": "",
+   "dist_km": null,
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjdhdmIwdGdwYWQ0eDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.1SvTiwie0LmYTT7PbNTmbGyiwIrv46Ld0p9qPVd73zY/image;s=400x300",
+   "created": "2026-11-25T16:58:00Z",
+   "valid_to": null,
+   "business": false,
+   "koszt": {
+    "koszt": 36553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     912,
+     987,
+     1037
+    ],
+    "r60": [
+     760,
+     822,
+     864
+    ]
+   },
+   "budget": "near",
+   "first_seen": "2026-11-18T00:00:46+00:00",
+   "last_seen": "2026-11-30T17:28:31+00:00",
+   "prev_price": 27500
+  },
+  {
    "id": "oto-6151449330",
    "src": "OTOMOTO",
    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6IiQYG.html",
@@ -1625,44 +1663,6 @@
    "last_seen": "2026-11-29T14:35:34+00:00",
    "prev_price": null,
    "missing_since": "2026-11-29T23:22:48+00:00"
-  },
-  {
-   "id": "oto-6151741095",
-   "src": "OTOMOTO",
-   "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6Ik4Sz.html",
-   "title": "Toyota Prius 1.8 HSD Premium",
-   "model": "Prius",
-   "price": 26900,
-   "year": 2011,
-   "mileage": 299317,
-   "fuel": "hybrid",
-   "lpg": false,
-   "city": "",
-   "region": "",
-   "dist_km": null,
-   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6Ijlibzc4cTY5MGlmNDMtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.7YQiC7xQfVOZ0Ar62M5j6WfUvJuM4yZUQypi_rfj_GI/image;s=400x300",
-   "created": "2026-11-25T16:58:00Z",
-   "valid_to": null,
-   "business": false,
-   "koszt": {
-    "koszt": 36553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     912,
-     987,
-     1037
-    ],
-    "r60": [
-     760,
-     822,
-     864
-    ]
-   },
-   "budget": "near",
-   "first_seen": "2026-11-18T00:00:46+00:00",
-   "last_seen": "2026-11-28T14:33:39+00:00",
-   "prev_price": 27500,
-   "missing_since": "2026-11-28T22:59:58+00:00"
   },
   {
    "id": "oto-6151521733",
@@ -2078,7 +2078,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-19T14:44:21+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00",
+   "last_seen": "2026-11-30T17:28:31+00:00",
    "prev_price": null
   },
   {
@@ -2115,7 +2115,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-13T13:28:31+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00",
+   "last_seen": "2026-11-30T17:28:31+00:00",
    "prev_price": 22800
   },
   {
@@ -2152,7 +2152,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-09T14:22:52+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00",
+   "last_seen": "2026-11-30T17:28:31+00:00",
    "prev_price": 26900
   },
   {
@@ -2189,7 +2189,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-16T14:02:27+00:00",
-   "last_seen": "2026-11-29T23:22:48+00:00",
+   "last_seen": "2026-11-30T17:28:31+00:00",
    "prev_price": null
   },
   {
