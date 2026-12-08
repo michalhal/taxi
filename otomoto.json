@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-08T05:50:44+00:00",
+ "generated_at": "2026-12-08T17:13:06+00:00",
  "source": "OTOMOTO (scraper)",
  "count": 78,
  "cost_model": {
@@ -79,9 +79,8 @@
    },
    "budget": "in",
    "first_seen": "2026-12-03T05:38:05+00:00",
-   "last_seen": "2026-12-06T14:44:47+00:00",
-   "prev_price": 22500,
-   "missing_since": "2026-12-06T23:41:40+00:00"
+   "last_seen": "2026-12-08T17:13:06+00:00",
+   "prev_price": 22500
   },
   {
    "id": "oto-6151270329",
@@ -383,7 +382,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-03T19:07:39+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": null
   },
   {
@@ -609,7 +608,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-26T15:49:08+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": null
   },
   {
@@ -646,7 +645,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-15T13:00:24+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": 22900
   },
   {
@@ -683,7 +682,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-06T14:44:47+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": null
   },
   {
@@ -1028,43 +1027,6 @@
    "missing_since": "2026-10-19T11:18:09+00:00"
   },
   {
-   "id": "oto-6151759305",
-   "src": "OTOMOTO",
-   "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6Ik9Ch.html",
-   "title": "Toyota Prius 1.8 HSD Active",
-   "model": "Prius",
-   "price": 19000,
-   "year": 2010,
-   "mileage": 341532,
-   "fuel": "hybrid",
-   "lpg": true,
-   "city": "",
-   "region": "",
-   "dist_km": null,
-   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImJqeWc3Z3lmbXJxeTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.mrzMDG6Z7XBUtF_am4l94ERZ8zXyIuuLpy8uHX38prU/image;s=400x300",
-   "created": "2026-12-03T17:05:00Z",
-   "valid_to": null,
-   "business": false,
-   "koszt": {
-    "koszt": 23653,
-    "lpg_doliczone": 0,
-    "r48": [
-     590,
-     665,
-     715
-    ],
-    "r60": [
-     492,
-     554,
-     596
-    ]
-   },
-   "budget": "in",
-   "first_seen": "2026-11-18T23:38:26+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
-   "prev_price": 22000
-  },
-  {
    "id": "oto-6151759423",
    "src": "OTOMOTO",
    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6Ik9Eb.html",
@@ -1098,8 +1060,82 @@
    },
    "budget": "in",
    "first_seen": "2026-11-18T23:38:26+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": 22000
+  },
+  {
+   "id": "oto-6151759305",
+   "src": "OTOMOTO",
+   "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6Ik9Ch.html",
+   "title": "Toyota Prius 1.8 HSD Active",
+   "model": "Prius",
+   "price": 19000,
+   "year": 2010,
+   "mileage": 341532,
+   "fuel": "hybrid",
+   "lpg": true,
+   "city": "",
+   "region": "",
+   "dist_km": null,
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImJqeWc3Z3lmbXJxeTItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.mrzMDG6Z7XBUtF_am4l94ERZ8zXyIuuLpy8uHX38prU/image;s=400x300",
+   "created": "2026-12-03T17:05:00Z",
+   "valid_to": null,
+   "business": false,
+   "koszt": {
+    "koszt": 23653,
+    "lpg_doliczone": 0,
+    "r48": [
+     590,
+     665,
+     715
+    ],
+    "r60": [
+     492,
+     554,
+     596
+    ]
+   },
+   "budget": "in",
+   "first_seen": "2026-11-18T23:38:26+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
+   "prev_price": 22000
+  },
+  {
+   "id": "oto-6151980591",
+   "src": "OTOMOTO",
+   "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6Il5bp.html",
+   "title": "Toyota Prius (Hybrid) Comfort",
+   "model": "Prius",
+   "price": 19399,
+   "year": 2010,
+   "mileage": 300000,
+   "fuel": "hybrid",
+   "lpg": true,
+   "city": "",
+   "region": "",
+   "dist_km": null,
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjFoZ3VvYnk1cXVxaDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.9k069hsYy-SNqW02xQg8maBZQjwwUPQHawOu8pmjR7s/image;s=400x300",
+   "created": "2026-12-01T01:35:25Z",
+   "valid_to": null,
+   "business": false,
+   "koszt": {
+    "koszt": 24052,
+    "lpg_doliczone": 0,
+    "r48": [
+     600,
+     675,
+     725
+    ],
+    "r60": [
+     500,
+     562,
+     604
+    ]
+   },
+   "budget": "in",
+   "first_seen": "2026-12-01T07:58:05+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
+   "prev_price": null
   },
   {
    "id": "oto-6151176115",
@@ -1135,7 +1171,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-07T17:35:07+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": null
   },
   {
@@ -1172,44 +1208,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-28T14:33:39+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "oto-6151980591",
-   "src": "OTOMOTO",
-   "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6Il5bp.html",
-   "title": "Toyota Prius (Hybrid) Comfort",
-   "model": "Prius",
-   "price": 19399,
-   "year": 2010,
-   "mileage": 300000,
-   "fuel": "hybrid",
-   "lpg": true,
-   "city": "",
-   "region": "",
-   "dist_km": null,
-   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjFoZ3VvYnk1cXVxaDEtT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.9k069hsYy-SNqW02xQg8maBZQjwwUPQHawOu8pmjR7s/image;s=400x300",
-   "created": "2026-12-01T01:35:25Z",
-   "valid_to": null,
-   "business": false,
-   "koszt": {
-    "koszt": 24052,
-    "lpg_doliczone": 0,
-    "r48": [
-     600,
-     675,
-     725
-    ],
-    "r60": [
-     500,
-     562,
-     604
-    ]
-   },
-   "budget": "in",
-   "first_seen": "2026-12-01T07:58:05+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": null
   },
   {
@@ -1701,7 +1700,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-05T14:45:02+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": null
   },
   {
@@ -1776,7 +1775,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-27T01:12:46+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": null
   },
   {
@@ -1926,7 +1925,7 @@
    },
    "budget": "near",
    "first_seen": "2026-10-30T21:45:06+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": null
   },
   {
@@ -2419,7 +2418,44 @@
    },
    "budget": "near",
    "first_seen": "2026-12-05T00:14:20+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "oto-6152053372",
+   "src": "OTOMOTO",
+   "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6Ilo7i.html",
+   "title": "Toyota Prius (Hybrid)",
+   "model": "Prius",
+   "price": 25900,
+   "year": 2010,
+   "mileage": 220000,
+   "fuel": "hybrid",
+   "lpg": false,
+   "city": "",
+   "region": "",
+   "dist_km": null,
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImZqbGM1dWIxOW4xai1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0._kY-h2uF96LxsUQC9CE4-YZdQjt7RnOcSFqafzxuBSE/image;s=400x300",
+   "created": "2026-12-08T14:38:00Z",
+   "valid_to": null,
+   "business": true,
+   "koszt": {
+    "koszt": 35553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     887,
+     962,
+     1012
+    ],
+    "r60": [
+     739,
+     802,
+     843
+    ]
+   },
+   "budget": "near",
+   "first_seen": "2026-12-03T05:38:05+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": null
   },
   {
@@ -2456,44 +2492,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-05T00:14:20+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "oto-6152053372",
-   "src": "OTOMOTO",
-   "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6Ilo7i.html",
-   "title": "Toyota Prius (Hybrid)",
-   "model": "Prius",
-   "price": 25900,
-   "year": 2010,
-   "mileage": 220000,
-   "fuel": "hybrid",
-   "lpg": false,
-   "city": "",
-   "region": "",
-   "dist_km": null,
-   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImZqbGM1dWIxOW4xai1PVE9NT1RPUEwiLCJ3IjpbeyJmbiI6IndnNGducXA2eTFmLU9UT01PVE9QTCIsInMiOiIxNiIsImEiOiIwIiwicCI6IjEwLC0xMCJ9XX0._kY-h2uF96LxsUQC9CE4-YZdQjt7RnOcSFqafzxuBSE/image;s=400x300",
-   "created": "2026-12-04T16:08:13Z",
-   "valid_to": null,
-   "business": true,
-   "koszt": {
-    "koszt": 35553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     887,
-     962,
-     1012
-    ],
-    "r60": [
-     739,
-     802,
-     843
-    ]
-   },
-   "budget": "near",
-   "first_seen": "2026-12-03T05:38:05+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": null
   },
   {
@@ -2530,7 +2529,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-09T14:22:52+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": 26100
   },
   {
@@ -2567,7 +2566,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-16T14:02:27+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": null
   },
   {
@@ -2604,7 +2603,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-13T13:28:31+00:00",
-   "last_seen": "2026-12-08T05:50:44+00:00",
+   "last_seen": "2026-12-08T17:13:06+00:00",
    "prev_price": 22800
   },
   {
