@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-11T22:26:59+00:00",
+ "generated_at": "2026-12-12T09:00:18+00:00",
  "source": "OTOMOTO (scraper)",
  "count": 81,
  "cost_model": {
@@ -79,7 +79,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-03T05:38:05+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": 22500
   },
   {
@@ -192,7 +192,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-09T02:58:26+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -646,7 +646,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-26T15:49:08+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -683,45 +683,8 @@
    },
    "budget": "in",
    "first_seen": "2026-11-15T13:00:24+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": 21999
-  },
-  {
-   "id": "oto-6151877149",
-   "src": "OTOMOTO",
-   "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6IkEgZ.html",
-   "title": "Toyota Prius (Hybrid)",
-   "model": "Prius",
-   "price": 20000,
-   "year": 2011,
-   "mileage": 357000,
-   "fuel": "hybrid",
-   "lpg": false,
-   "city": "",
-   "region": "",
-   "dist_km": null,
-   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjY4aTRtdXpvc3d5ZzItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.3cWSiWP1-MDQusDTXUlvQLh8W6xOHjRgl7M3lVmz5DU/image;s=400x300",
-   "created": "2026-12-11T07:05:00Z",
-   "valid_to": null,
-   "business": false,
-   "koszt": {
-    "koszt": 29653,
-    "lpg_doliczone": 5000,
-    "r48": [
-     740,
-     815,
-     865
-    ],
-    "r60": [
-     617,
-     679,
-     721
-    ]
-   },
-   "budget": "in",
-   "first_seen": "2026-11-26T15:49:08+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
-   "prev_price": null
   },
   {
    "id": "oto-6152107900",
@@ -757,7 +720,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-06T14:44:47+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -794,8 +757,46 @@
    },
    "budget": "in",
    "first_seen": "2026-12-02T00:23:35+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
+  },
+  {
+   "id": "oto-6151877149",
+   "src": "OTOMOTO",
+   "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6IkEgZ.html",
+   "title": "Toyota Prius (Hybrid)",
+   "model": "Prius",
+   "price": 20000,
+   "year": 2011,
+   "mileage": 357000,
+   "fuel": "hybrid",
+   "lpg": false,
+   "city": "",
+   "region": "",
+   "dist_km": null,
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6IjY4aTRtdXpvc3d5ZzItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.3cWSiWP1-MDQusDTXUlvQLh8W6xOHjRgl7M3lVmz5DU/image;s=400x300",
+   "created": "2026-12-11T07:05:00Z",
+   "valid_to": null,
+   "business": false,
+   "koszt": {
+    "koszt": 29653,
+    "lpg_doliczone": 5000,
+    "r48": [
+     740,
+     815,
+     865
+    ],
+    "r60": [
+     617,
+     679,
+     721
+    ]
+   },
+   "budget": "in",
+   "first_seen": "2026-11-26T15:49:08+00:00",
+   "last_seen": "2026-12-11T22:26:59+00:00",
+   "prev_price": null,
+   "missing_since": "2026-12-12T09:00:18+00:00"
   },
   {
    "id": "oto-6151581076",
@@ -1097,7 +1098,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-18T23:38:26+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": 19000
   },
   {
@@ -1134,7 +1135,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-18T23:38:26+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": 19000
   },
   {
@@ -1171,7 +1172,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-01T07:58:05+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -1208,7 +1209,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-04T06:23:20+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -1245,7 +1246,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-07T17:35:07+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -1282,7 +1283,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-28T14:33:39+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -1736,7 +1737,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-05T14:45:02+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -1811,7 +1812,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-27T01:12:46+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": 29500
   },
   {
@@ -1848,7 +1849,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-11T08:43:49+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -1998,7 +1999,7 @@
    },
    "budget": "near",
    "first_seen": "2026-10-30T21:45:06+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -2035,7 +2036,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-09T02:58:26+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -2528,7 +2529,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-05T00:14:20+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -2565,7 +2566,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-05T00:14:20+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -2602,7 +2603,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-16T14:02:27+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": null
   },
   {
@@ -2639,7 +2640,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-13T13:28:31+00:00",
-   "last_seen": "2026-12-11T22:26:59+00:00",
+   "last_seen": "2026-12-12T09:00:18+00:00",
    "prev_price": 22800
   },
   {
