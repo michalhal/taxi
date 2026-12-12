@@ -1,7 +1,7 @@
 {
- "generated_at": "2026-12-12T01:40:41+00:00",
+ "generated_at": "2026-12-12T19:53:24+00:00",
  "source": "OLX API (droga: r.jina.ai)",
- "count": 853,
+ "count": 857,
  "cost_model": {
   "baza": 4653,
   "lpg": 5000,
@@ -233,7 +233,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-28T00:07:57+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -384,8 +384,45 @@
    },
    "budget": "in",
    "first_seen": "2026-12-11T05:59:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
+  },
+  {
+   "id": "olx-1114290681",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-prius-plus-7-lpg-CID5-ID1dprUl.html",
+   "title": "Toyota prius plus 7 LPG",
+   "model": "Prius+",
+   "price": 25000,
+   "year": 2015,
+   "mileage": 395000,
+   "fuel": "Hybryda Plug-in",
+   "lpg": true,
+   "city": "Warszawa",
+   "region": "Mazowieckie",
+   "dist_km": 258,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/o1hyfgdkco1l2-PL/image;s=400x300",
+   "created": "2026-11-23T15:40:40+01:00",
+   "valid_to": "2026-12-23T15:45:26+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 29653,
+    "lpg_doliczone": 0,
+    "r48": [
+     740,
+     815,
+     865
+    ],
+    "r60": [
+     617,
+     679,
+     721
+    ]
+   },
+   "budget": "in",
+   "first_seen": "2026-11-25T14:39:17+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 35000
   },
   {
    "id": "olx-1110545327",
@@ -649,7 +686,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -686,7 +723,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-28T16:59:54+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 27000
   },
   {
@@ -723,7 +760,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-09T18:04:43+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -760,7 +797,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-16T18:41:59+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -1402,8 +1439,82 @@
    },
    "budget": "in",
    "first_seen": "2026-11-19T23:07:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 26000
+  },
+  {
+   "id": "olx-1115559918",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybryda-salon-polska-CID5-ID1duM5U.html",
+   "title": "Toyota auris hybryda Salon Polska",
+   "model": "Auris Hybrid",
+   "price": 24999,
+   "year": 2013,
+   "mileage": 275000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Rumia",
+   "region": "Pomorskie",
+   "dist_km": 481,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/frmldmmiw34d-PL/image;s=400x300",
+   "created": "2026-11-29T11:41:25+01:00",
+   "valid_to": "2026-12-29T11:43:23+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 34652,
+    "lpg_doliczone": 5000,
+    "r48": [
+     865,
+     939,
+     989
+    ],
+    "r60": [
+     721,
+     783,
+     824
+    ]
+   },
+   "budget": "in",
+   "first_seen": "2026-12-05T17:19:38+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 28900
+  },
+  {
+   "id": "olx-1103411642",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-1-8-hsd-sprawny-lpg-taxi-CID5-ID1cFNLY.html",
+   "title": "Toyota 1.8 HSD sprawny LPG TAXI",
+   "model": "Auris Hybrid",
+   "price": 21000,
+   "year": 2013,
+   "mileage": 550000,
+   "fuel": "CNG i Hybryda",
+   "lpg": true,
+   "city": "Warszawa",
+   "region": "Mazowieckie",
+   "dist_km": 265,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/jat4terechna2-PL/image;s=400x300",
+   "created": "2026-10-08T10:19:09+02:00",
+   "valid_to": "2027-01-02T09:11:22+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 25653,
+    "lpg_doliczone": 0,
+    "r48": [
+     640,
+     715,
+     765
+    ],
+    "r60": [
+     533,
+     596,
+     637
+    ]
+   },
+   "budget": "in",
+   "first_seen": "2026-10-16T21:59:52+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 25000
   },
   {
    "id": "olx-1103415921",
@@ -1440,44 +1551,8 @@
    "budget": "in",
    "first_seen": "2026-10-16T21:59:52+00:00",
    "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 21000
-  },
-  {
-   "id": "olx-1103411642",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-1-8-hsd-sprawny-lpg-taxi-CID5-ID1cFNLY.html",
-   "title": "Toyota 1.8 HSD sprawny LPG TAXI",
-   "model": "Auris Hybrid",
-   "price": 21000,
-   "year": 2013,
-   "mileage": 550000,
-   "fuel": "CNG i Hybryda",
-   "lpg": true,
-   "city": "Warszawa",
-   "region": "Mazowieckie",
-   "dist_km": 265,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/jat4terechna2-PL/image;s=400x300",
-   "created": "2026-10-08T10:19:09+02:00",
-   "valid_to": "2027-01-02T09:11:22+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 25653,
-    "lpg_doliczone": 0,
-    "r48": [
-     640,
-     715,
-     765
-    ],
-    "r60": [
-     533,
-     596,
-     637
-    ]
-   },
-   "budget": "in",
-   "first_seen": "2026-10-16T21:59:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 25000
+   "prev_price": 21000,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1104299717",
@@ -2310,7 +2385,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-28T00:07:57+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 27500
   },
   {
@@ -2347,7 +2422,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 30800
   },
   {
@@ -2991,8 +3066,44 @@
    },
    "budget": "in",
    "first_seen": "2026-11-27T00:41:22+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
+  },
+  {
+   "id": "olx-1118563465",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-prius-hybryda-automat-dobry-stan-zamiana-CID5-ID1dHnsd.html",
+   "title": "Toyota Prius • Hybryda • Automat • Dobry Stan • Zamiana",
+   "model": "Prius",
+   "price": 14990,
+   "year": 2011,
+   "mileage": 294,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Wrocław",
+   "region": "Dolnośląskie",
+   "dist_km": 167,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/co11sd02d1fq3-PL/image;s=400x300",
+   "created": "2026-12-12T14:52:24+01:00",
+   "valid_to": "2027-01-11T14:52:47+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 24643,
+    "lpg_doliczone": 5000,
+    "r48": [
+     615,
+     690,
+     740
+    ],
+    "r60": [
+     512,
+     575,
+     616
+    ]
+   },
+   "budget": "in",
+   "first_seen": "2026-12-12T19:53:24+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1116181159",
@@ -3028,7 +3139,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -3065,7 +3176,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-29T13:35:37+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -3102,7 +3213,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-08T02:21:22+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -4084,7 +4195,7 @@
    },
    "budget": "in",
    "first_seen": "2026-10-16T21:59:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 15000
   },
   {
@@ -4121,7 +4232,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 20500
   },
   {
@@ -5595,7 +5706,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-18T07:44:53+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 38000
   },
   {
@@ -5632,7 +5743,7 @@
    },
    "budget": "near",
    "first_seen": "2026-10-20T05:02:15+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 34950
   },
   {
@@ -5744,7 +5855,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 31600
   },
   {
@@ -5781,7 +5892,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-27T00:41:22+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 36900
   },
   {
@@ -5818,7 +5929,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-09T18:04:43+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -5911,7 +6022,7 @@
    "city": "Warszawa",
    "region": "Mazowieckie",
    "dist_km": 251,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/jsc8ellb3jlo2-PL/image;s=400x300",
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/gfbri1724tue2-PL/image;s=400x300",
    "created": "2026-11-27T12:08:39+01:00",
    "valid_to": "2026-12-27T11:07:08+01:00",
    "business": false,
@@ -5931,8 +6042,45 @@
    },
    "budget": "near",
    "first_seen": "2026-11-28T00:07:57+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 36500
+  },
+  {
+   "id": "olx-1116848910",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-1-8-hsd-136km-serwisowany-bezwypadkowy-CID5-ID1dAbq6.html",
+   "title": "Toyota Auris 1.8 HSD 136KM Serwisowany Bezwypadkowy",
+   "model": "Auris Hybrid",
+   "price": 31500,
+   "year": 2016,
+   "mileage": 359000,
+   "fuel": "CNG i Hybryda",
+   "lpg": true,
+   "city": "Otwock Mały",
+   "region": "Mazowieckie",
+   "dist_km": 253,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/oc5yr3yayfxu1-PL/image;s=400x300",
+   "created": "2026-12-04T22:56:15+01:00",
+   "valid_to": "2027-01-03T22:55:29+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 36153,
+    "lpg_doliczone": 0,
+    "r48": [
+     902,
+     977,
+     1027
+    ],
+    "r60": [
+     752,
+     814,
+     856
+    ]
+   },
+   "budget": "near",
+   "first_seen": "2026-12-05T17:19:38+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
   },
   {
    "id": "olx-1118123447",
@@ -5969,44 +6117,8 @@
    "budget": "near",
    "first_seen": "2026-12-11T05:59:34+00:00",
    "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1116848910",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-1-8-hsd-136km-serwisowany-bezwypadkowy-CID5-ID1dAbq6.html",
-   "title": "Toyota Auris 1.8 HSD 136KM Serwisowany Bezwypadkowy",
-   "model": "Auris Hybrid",
-   "price": 31500,
-   "year": 2016,
-   "mileage": 359000,
-   "fuel": "CNG i Hybryda",
-   "lpg": true,
-   "city": "Otwock Mały",
-   "region": "Mazowieckie",
-   "dist_km": 253,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/oc5yr3yayfxu1-PL/image;s=400x300",
-   "created": "2026-12-04T22:56:15+01:00",
-   "valid_to": "2027-01-03T22:55:29+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 36153,
-    "lpg_doliczone": 0,
-    "r48": [
-     902,
-     977,
-     1027
-    ],
-    "r60": [
-     752,
-     814,
-     856
-    ]
-   },
-   "budget": "near",
-   "first_seen": "2026-12-05T17:19:38+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
+   "prev_price": null,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1111706006",
@@ -6043,7 +6155,8 @@
    "budget": "near",
    "first_seen": "2026-11-12T16:54:47+00:00",
    "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 34900
+   "prev_price": 34900,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1115461421",
@@ -6421,44 +6534,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1114290681",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-prius-plus-7-lpg-CID5-ID1dprUl.html",
-   "title": "Toyota prius plus 7 LPG",
-   "model": "Prius+",
-   "price": 35000,
-   "year": 2015,
-   "mileage": 395000,
-   "fuel": "Hybryda Plug-in",
-   "lpg": true,
-   "city": "Warszawa",
-   "region": "Mazowieckie",
-   "dist_km": 258,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/o1hyfgdkco1l2-PL/image;s=400x300",
-   "created": "2026-11-23T15:40:40+01:00",
-   "valid_to": "2026-12-23T15:45:26+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 39653,
-    "lpg_doliczone": 0,
-    "r48": [
-     989,
-     1064,
-     1114
-    ],
-    "r60": [
-     825,
-     887,
-     928
-    ]
-   },
-   "budget": "near",
-   "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -6875,7 +6951,7 @@
    },
    "budget": "near",
    "first_seen": "2026-10-16T21:59:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 28800
   },
   {
@@ -6912,7 +6988,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 35900
   },
   {
@@ -6949,7 +7025,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 30900
   },
   {
@@ -6986,7 +7062,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-21T21:44:29+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 26900
   },
   {
@@ -7327,7 +7403,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 28900
   },
   {
@@ -7364,7 +7440,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-13T19:57:06+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -7401,7 +7477,7 @@
    },
    "budget": "near",
    "first_seen": "2026-10-27T05:18:18+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 31900
   },
   {
@@ -7438,7 +7514,7 @@
    },
    "budget": "near",
    "first_seen": "2026-10-20T23:15:04+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 30499
   },
   {
@@ -7476,44 +7552,8 @@
    "budget": "near",
    "first_seen": "2026-11-28T08:06:44+00:00",
    "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 29900
-  },
-  {
-   "id": "olx-1115559918",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybryda-salon-polska-CID5-ID1duM5U.html",
-   "title": "Toyota auris hybryda Salon Polska",
-   "model": "Auris Hybrid",
-   "price": 28900,
-   "year": 2013,
-   "mileage": 275000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Rumia",
-   "region": "Pomorskie",
-   "dist_km": 481,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/frmldmmiw34d-PL/image;s=400x300",
-   "created": "2026-11-29T11:41:25+01:00",
-   "valid_to": "2026-12-29T11:43:23+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 38553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     962,
-     1037,
-     1087
-    ],
-    "r60": [
-     802,
-     864,
-     906
-    ]
-   },
-   "budget": "near",
-   "first_seen": "2026-12-05T17:19:38+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
+   "prev_price": 29900,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1116826699",
@@ -8085,43 +8125,6 @@
    "missing_since": "2026-10-19T15:44:39+00:00"
   },
   {
-   "id": "olx-1115057618",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-prius-toyota-prius-1-8-hybrid-lpg-2012-bogate-wyposazenie-CID5-ID1dsFqi.html",
-   "title": "Toyota Prius+ Toyota Prius+ 1.8 Hybrid LPG | 2012 | Bogate wyposażenie",
-   "model": "Prius+",
-   "price": 31900,
-   "year": 2012,
-   "mileage": 398688,
-   "fuel": "CNG i Hybryda",
-   "lpg": true,
-   "city": "Łomianki",
-   "region": "Mazowieckie",
-   "dist_km": 264,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/a57ux84yi0bu-PL/image;s=400x300",
-   "created": "2026-11-26T19:03:36+01:00",
-   "valid_to": "2026-12-26T17:58:45+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 36553,
-    "lpg_doliczone": 0,
-    "r48": [
-     912,
-     987,
-     1037
-    ],
-    "r60": [
-     760,
-     822,
-     864
-    ]
-   },
-   "budget": "near",
-   "first_seen": "2026-11-27T00:41:22+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 30900
-  },
-  {
    "id": "olx-1113983934",
    "src": "OLX",
    "url": "https://www.olx.pl/d/oferta/1-8-hybryda-2012r-automat-navikameraserwisled-CID5-ID1doa6O.html",
@@ -8155,7 +8158,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-23T00:59:00+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -8192,8 +8195,46 @@
    },
    "budget": "near",
    "first_seen": "2026-11-29T01:26:43+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 32000
+  },
+  {
+   "id": "olx-1115057618",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-prius-toyota-prius-1-8-hybrid-lpg-2012-bogate-wyposazenie-CID5-ID1dsFqi.html",
+   "title": "Toyota Prius+ Toyota Prius+ 1.8 Hybrid LPG | 2012 | Bogate wyposażenie",
+   "model": "Prius+",
+   "price": 31900,
+   "year": 2012,
+   "mileage": 398688,
+   "fuel": "CNG i Hybryda",
+   "lpg": true,
+   "city": "Łomianki",
+   "region": "Mazowieckie",
+   "dist_km": 264,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/a57ux84yi0bu-PL/image;s=400x300",
+   "created": "2026-11-26T19:03:36+01:00",
+   "valid_to": "2026-12-26T17:58:45+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 36553,
+    "lpg_doliczone": 0,
+    "r48": [
+     912,
+     987,
+     1037
+    ],
+    "r60": [
+     760,
+     822,
+     864
+    ]
+   },
+   "budget": "near",
+   "first_seen": "2026-11-27T00:41:22+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "prev_price": 30900,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1104364282",
@@ -8987,7 +9028,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-08T02:21:22+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 34000
   },
   {
@@ -9024,7 +9065,81 @@
    },
    "budget": "near",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1104442646",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybrid-1-8-benzyna-raty-2011r-automat-kamera-led-zamiana-CID5-ID1cK7Z4.html",
+   "title": "Toyota Auris Hybrid 1.8 Benzyna/Raty/2011r/Automat/Kamera/Led/Zamiana",
+   "model": "Auris Hybrid",
+   "price": 26900,
+   "year": 2011,
+   "mileage": 214000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Wrocław",
+   "region": "Dolnośląskie",
+   "dist_km": 169,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/j4ik4339990d1-PL/image;s=400x300",
+   "created": "2026-10-12T15:47:34+02:00",
+   "valid_to": "2027-01-11T18:03:35+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 36553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     912,
+     987,
+     1037
+    ],
+    "r60": [
+     760,
+     822,
+     864
+    ]
+   },
+   "budget": "near",
+   "first_seen": "2026-10-16T21:59:52+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 26900
+  },
+  {
+   "id": "olx-1060682306",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybryda-lub-zamiana-i-doplace-CID5-ID19MwW8.html",
+   "title": "Toyota Auris --Hybryda lub zamiana ( i dopłacę )",
+   "model": "Auris Hybrid",
+   "price": 27000,
+   "year": 2011,
+   "mileage": 180604,
+   "fuel": "Benzyna",
+   "lpg": false,
+   "city": "Kalisz",
+   "region": "Wielkopolskie",
+   "dist_km": 179,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/tyv9a26cddky1-PL/image;s=400x300",
+   "created": "2026-03-14T10:57:10+01:00",
+   "valid_to": "2027-01-11T11:05:21+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 36653,
+    "lpg_doliczone": 5000,
+    "r48": [
+     915,
+     989,
+     1039
+    ],
+    "r60": [
+     762,
+     825,
+     866
+    ]
+   },
+   "budget": "near",
+   "first_seen": "2026-11-20T17:02:27+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -9061,7 +9176,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-11T05:59:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -9078,7 +9193,7 @@
    "city": "Wrocław",
    "region": "Dolnośląskie",
    "dist_km": 169,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/yvgq49993cpg1-PL/image;s=400x300",
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/gam0sb4d7jkz1-PL/image;s=400x300",
    "created": "2026-11-22T12:51:44+01:00",
    "valid_to": "2026-12-22T11:50:56+01:00",
    "business": false,
@@ -9098,7 +9213,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-23T00:59:00+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 28700
   },
   {
@@ -9136,44 +9251,6 @@
    "budget": "near",
    "first_seen": "2026-12-09T18:04:43+00:00",
    "last_seen": "2026-12-09T18:04:43+00:00",
-   "missing_since": "2026-12-11T05:59:34+00:00"
-  },
-  {
-   "id": "olx-1060682306",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybryda-lub-zamiana-i-doplace-CID5-ID19MwW8.html",
-   "title": "Toyota Auris --Hybryda lub zamiana ( i dopłacę )",
-   "model": "Auris Hybrid",
-   "price": 27000,
-   "year": 2011,
-   "mileage": 180604,
-   "fuel": "Benzyna",
-   "lpg": false,
-   "city": "Kalisz",
-   "region": "Wielkopolskie",
-   "dist_km": 179,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/tyv9a26cddky1-PL/image;s=400x300",
-   "created": "2026-03-14T10:57:10+01:00",
-   "valid_to": "2026-12-10T11:23:29+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 36653,
-    "lpg_doliczone": 5000,
-    "r48": [
-     915,
-     989,
-     1039
-    ],
-    "r60": [
-     762,
-     825,
-     866
-    ]
-   },
-   "budget": "near",
-   "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-09T18:04:43+00:00",
-   "prev_price": null,
    "missing_since": "2026-12-11T05:59:34+00:00"
   },
   {
@@ -9665,44 +9742,6 @@
    "first_seen": "2026-11-27T00:41:22+00:00",
    "last_seen": "2026-11-27T00:41:22+00:00",
    "missing_since": "2026-11-28T00:07:57+00:00"
-  },
-  {
-   "id": "olx-1104442646",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybrid-1-8-benzyna-raty-2011r-automat-kamera-led-zamiana-CID5-ID1cK7Z4.html",
-   "title": "Toyota Auris Hybrid 1.8 Benzyna/Raty/2011r/Automat/Kamera/Led/Zamiana",
-   "model": "Auris Hybrid",
-   "price": 26900,
-   "year": 2011,
-   "mileage": 214000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Psary",
-   "region": "Dolnośląskie",
-   "dist_km": 173,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/j4ik4339990d1-PL/image;s=400x300",
-   "created": "2026-10-12T15:47:34+02:00",
-   "valid_to": "2026-12-12T16:23:57+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 36553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     912,
-     987,
-     1037
-    ],
-    "r60": [
-     760,
-     822,
-     864
-    ]
-   },
-   "budget": "near",
-   "first_seen": "2026-10-16T21:59:52+00:00",
-   "last_seen": "2026-11-25T14:39:17+00:00",
-   "prev_price": 26900,
-   "missing_since": "2026-11-27T00:41:22+00:00"
   },
   {
    "id": "olx-1106807040",
@@ -10687,45 +10726,8 @@
    },
    "budget": "near",
    "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 22800
-  },
-  {
-   "id": "olx-1110530696",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-prius-toyota-prius-hybryda-tip-top-biala-perla-CID5-ID1d9FLq.html",
-   "title": "Toyota Prius Toyota prius hybryda tip top ,biała perła",
-   "model": "Prius",
-   "price": 27500,
-   "year": 2010,
-   "mileage": 311076,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Nidzica",
-   "region": "Warmińsko-mazurskie",
-   "dist_km": 357,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/inq04oyvcym52-PL/image;s=400x300",
-   "created": "2026-11-07T18:19:38+01:00",
-   "valid_to": "2027-01-09T20:49:34+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 37153,
-    "lpg_doliczone": 5000,
-    "r48": [
-     927,
-     1002,
-     1052
-    ],
-    "r60": [
-     773,
-     835,
-     876
-    ]
-   },
-   "budget": "near",
-   "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 28500
   },
   {
    "id": "olx-1112460927",
@@ -10761,7 +10763,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -10798,8 +10800,83 @@
    },
    "budget": "near",
    "first_seen": "2026-10-20T23:15:04+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 32000
+  },
+  {
+   "id": "olx-1110521830",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-CID5-ID1d9Dsq.html",
+   "title": "Toyota Auris",
+   "model": "Auris Hybrid",
+   "price": 33500,
+   "year": 2010,
+   "mileage": 172697,
+   "fuel": "CNG i Hybryda",
+   "lpg": true,
+   "city": "Ząbki",
+   "region": "Mazowieckie",
+   "dist_km": 268,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/1s4ftacr6uvv1-PL/image;s=400x300",
+   "created": "2026-11-07T17:23:48+01:00",
+   "valid_to": "2027-01-11T09:09:07+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 38153,
+    "lpg_doliczone": 0,
+    "r48": [
+     952,
+     1027,
+     1077
+    ],
+    "r60": [
+     793,
+     856,
+     897
+    ]
+   },
+   "budget": "near",
+   "first_seen": "2026-11-20T17:02:27+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1110530696",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-prius-toyota-prius-hybryda-tip-top-biala-perla-CID5-ID1d9FLq.html",
+   "title": "Toyota Prius Toyota prius hybryda tip top ,biała perła",
+   "model": "Prius",
+   "price": 27500,
+   "year": 2010,
+   "mileage": 311076,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Nidzica",
+   "region": "Warmińsko-mazurskie",
+   "dist_km": 357,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/inq04oyvcym52-PL/image;s=400x300",
+   "created": "2026-11-07T18:19:38+01:00",
+   "valid_to": "2027-01-09T20:49:34+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 37153,
+    "lpg_doliczone": 5000,
+    "r48": [
+     927,
+     1002,
+     1052
+    ],
+    "r60": [
+     773,
+     835,
+     876
+    ]
+   },
+   "budget": "near",
+   "first_seen": "2026-11-20T17:02:27+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "prev_price": 28500,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1116373184",
@@ -10949,44 +11026,6 @@
    },
    "budget": "near",
    "first_seen": "2026-12-05T17:19:38+00:00",
-   "last_seen": "2026-12-07T08:37:31+00:00",
-   "prev_price": null,
-   "missing_since": "2026-12-08T02:21:22+00:00"
-  },
-  {
-   "id": "olx-1110521830",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-CID5-ID1d9Dsq.html",
-   "title": "Toyota Auris",
-   "model": "Auris Hybrid",
-   "price": 33500,
-   "year": 2010,
-   "mileage": 172697,
-   "fuel": "CNG i Hybryda",
-   "lpg": true,
-   "city": "Ząbki",
-   "region": "Mazowieckie",
-   "dist_km": 268,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/t925ci8zzran1-PL/image;s=400x300",
-   "created": "2026-11-07T17:23:48+01:00",
-   "valid_to": "2026-12-07T17:23:00+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 38153,
-    "lpg_doliczone": 0,
-    "r48": [
-     952,
-     1027,
-     1077
-    ],
-    "r60": [
-     793,
-     856,
-     897
-    ]
-   },
-   "budget": "near",
-   "first_seen": "2026-11-20T17:02:27+00:00",
    "last_seen": "2026-12-07T08:37:31+00:00",
    "prev_price": null,
    "missing_since": "2026-12-08T02:21:22+00:00"
@@ -11518,7 +11557,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -11631,7 +11670,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-16T06:50:43+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 57998
   },
   {
@@ -11668,7 +11707,7 @@
    },
    "budget": "out",
    "first_seen": "2026-12-09T18:04:43+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -11817,7 +11856,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -11854,7 +11893,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-18T07:44:53+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 57900
   },
   {
@@ -12010,43 +12049,6 @@
    "missing_since": "2026-10-28T05:57:32+00:00"
   },
   {
-   "id": "olx-1095406556",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-prius-serwisowany-w-toyota-udokumentowane-CID5-ID1c8dhG.html",
-   "title": "Toyota Prius Serwisowany w Toyota, udokumentowane",
-   "model": "Prius",
-   "price": 59900,
-   "year": 2019,
-   "mileage": 166000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Piła",
-   "region": "Wielkopolskie",
-   "dist_km": 358,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/g6kor9nezrf22-PL/image;s=400x300",
-   "created": "2026-09-01T15:21:56+02:00",
-   "valid_to": "2026-12-12T11:01:24+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 69553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1735,
-     1810,
-     1860
-    ],
-    "r60": [
-     1446,
-     1509,
-     1550
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-12T16:54:47+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
    "id": "olx-1116721505",
    "src": "OLX",
    "url": "https://www.olx.pl/d/oferta/toyota-prius-1-8-hsd-136km-skora-ast-pasa-distronic-7-osob-CID5-ID1dzEhb.html",
@@ -12080,7 +12082,7 @@
    },
    "budget": "out",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 55900
   },
   {
@@ -12117,8 +12119,46 @@
    },
    "budget": "out",
    "first_seen": "2026-10-21T13:58:22+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 48500
+  },
+  {
+   "id": "olx-1095406556",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-prius-serwisowany-w-toyota-udokumentowane-CID5-ID1c8dhG.html",
+   "title": "Toyota Prius Serwisowany w Toyota, udokumentowane",
+   "model": "Prius",
+   "price": 59900,
+   "year": 2019,
+   "mileage": 166000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Piła",
+   "region": "Wielkopolskie",
+   "dist_km": 358,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/g6kor9nezrf22-PL/image;s=400x300",
+   "created": "2026-09-01T15:21:56+02:00",
+   "valid_to": "2026-12-12T11:01:24+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 69553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1735,
+     1810,
+     1860
+    ],
+    "r60": [
+     1446,
+     1509,
+     1550
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-12T16:54:47+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "prev_price": null,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1117628185",
@@ -12381,7 +12421,7 @@
    },
    "budget": "out",
    "first_seen": "2026-10-20T20:03:28+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 54000
   },
   {
@@ -12398,7 +12438,7 @@
    "city": "Warszawa",
    "region": "Mazowieckie",
    "dist_km": 256,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/pdqax1mmqht91-PL/image;s=400x300",
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/xum0zbj5re5i2-PL/image;s=400x300",
    "created": "2026-11-19T17:37:36+01:00",
    "valid_to": "2026-12-19T16:36:18+01:00",
    "business": false,
@@ -12418,7 +12458,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-19T23:07:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 53300
   },
   {
@@ -12455,7 +12495,7 @@
    },
    "budget": "out",
    "first_seen": "2026-10-18T22:29:28+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 56900
   },
   {
@@ -12492,7 +12532,7 @@
    },
    "budget": "out",
    "first_seen": "2026-12-11T05:59:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -12529,7 +12569,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-15T21:08:00+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -12566,7 +12606,7 @@
    },
    "budget": "out",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -12603,82 +12643,8 @@
    },
    "budget": "out",
    "first_seen": "2026-11-21T21:44:29+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 51900
-  },
-  {
-   "id": "olx-1116492228",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybrid-salon-polska-serwis-aso-automat-klimatronic-tempomat-CID5-ID1dyGDa.html",
-   "title": "Toyota Auris Hybrid, Salon Polska, Serwis ASO, Automat, Klimatronic, Tempomat,",
-   "model": "Auris Hybrid",
-   "price": 49500,
-   "year": 2018,
-   "mileage": 187956,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Łódź",
-   "region": "Łódzkie",
-   "dist_km": 169,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/6f59768bbvw12-PL/image;s=400x300",
-   "created": "2026-12-03T09:22:07+01:00",
-   "valid_to": "2027-01-02T09:18:14+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 59153,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1476,
-     1551,
-     1601
-    ],
-    "r60": [
-     1230,
-     1292,
-     1334
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1109295057",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-sprowadzony-z-niemiec-zarejestrowany-super-stan-oszczedny-CID5-ID1d4ujL.html",
-   "title": "Toyota Auris Sprowadzony z Niemiec zarejestrowany super stan oszczędny",
-   "model": "Auris Hybrid",
-   "price": 55900,
-   "year": 2018,
-   "mileage": 153382,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Lublin",
-   "region": "Lubelskie",
-   "dist_km": 271,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/2xz5agdpk4al1-PL/image;s=400x300",
-   "created": "2026-11-02T11:08:39+01:00",
-   "valid_to": "2027-01-01T19:44:10+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 65553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1636,
-     1711,
-     1760
-    ],
-    "r60": [
-     1363,
-     1425,
-     1467
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-02T18:33:48+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
   },
   {
    "id": "olx-1116760305",
@@ -12714,44 +12680,119 @@
    },
    "budget": "out",
    "first_seen": "2026-12-05T17:19:38+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
-   "id": "olx-1118299802",
+   "id": "olx-1116492228",
    "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-salon-polska-oryginalny-przebieg-wysoka-wersja-wyposazenia-CID5-ID1dGgRA.html",
-   "title": "Toyota Auris *** Salon Polska * oryginalny przebieg * wysoka wersja wyposażenia ***",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybrid-salon-polska-serwis-aso-automat-klimatronic-tempomat-CID5-ID1dyGDa.html",
+   "title": "Toyota Auris Hybrid, Salon Polska, Serwis ASO, Automat, Klimatronic, Tempomat,",
    "model": "Auris Hybrid",
-   "price": 52900,
+   "price": 49500,
    "year": 2018,
-   "mileage": 91440,
+   "mileage": 187956,
    "fuel": "CNG i Hybryda",
    "lpg": false,
-   "city": "Wierzchosławice",
-   "region": "Małopolskie",
-   "dist_km": 134,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/qgdh61leorxf-PL/image;s=400x300",
-   "created": "2026-12-11T13:37:33+01:00",
-   "valid_to": "2027-01-10T12:33:57+01:00",
-   "business": false,
+   "city": "Łódź",
+   "region": "Łódzkie",
+   "dist_km": 169,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/6f59768bbvw12-PL/image;s=400x300",
+   "created": "2026-12-03T09:22:07+01:00",
+   "valid_to": "2027-01-02T09:18:14+01:00",
+   "business": true,
    "koszt": {
-    "koszt": 62553,
+    "koszt": 59153,
     "lpg_doliczone": 5000,
     "r48": [
-     1561,
-     1636,
-     1686
+     1476,
+     1551,
+     1601
     ],
     "r60": [
-     1301,
-     1363,
-     1405
+     1230,
+     1292,
+     1334
     ]
    },
    "budget": "out",
-   "first_seen": "2026-12-12T01:40:41+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00"
+   "first_seen": "2026-12-04T13:56:34+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1110572438",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybryda-serwis-aso-bez-korozji-super-stan-CID5-ID1d9QCG.html",
+   "title": "Toyota Auris * Hybryda * Serwis Aso * Bez korozji * Super Stan *",
+   "model": "Auris Hybrid",
+   "price": 49900,
+   "year": 2018,
+   "mileage": 235000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Zamość",
+   "region": "Lubelskie",
+   "dist_km": 304,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/u6fd4e2iu0oh3-PL/image;s=400x300",
+   "created": "2026-11-07T22:08:45+01:00",
+   "valid_to": "2027-01-11T11:12:31+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 59553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1486,
+     1561,
+     1611
+    ],
+    "r60": [
+     1238,
+     1301,
+     1342
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-07T23:43:20+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1109295057",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-sprowadzony-z-niemiec-zarejestrowany-super-stan-oszczedny-CID5-ID1d4ujL.html",
+   "title": "Toyota Auris Sprowadzony z Niemiec zarejestrowany super stan oszczędny",
+   "model": "Auris Hybrid",
+   "price": 55900,
+   "year": 2018,
+   "mileage": 153382,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Lublin",
+   "region": "Lubelskie",
+   "dist_km": 271,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/g4lqyl189wt01-PL/image;s=400x300",
+   "created": "2026-11-02T11:08:39+01:00",
+   "valid_to": "2027-01-01T19:44:10+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 65553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1636,
+     1711,
+     1760
+    ],
+    "r60": [
+     1363,
+     1425,
+     1467
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-02T18:33:48+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
   },
   {
    "id": "olx-1116298369",
@@ -12767,7 +12808,7 @@
    "city": "Nowa Wieś",
    "region": "Warmińsko-mazurskie",
    "dist_km": 374,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/qzat8sr04ybr1-PL/image;s=400x300",
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/rh6047dik3851-PL/image;s=400x300",
    "created": "2026-12-02T10:35:30+01:00",
    "valid_to": "2027-01-01T10:34:44+01:00",
    "business": true,
@@ -12787,7 +12828,8 @@
    },
    "budget": "out",
    "first_seen": "2026-12-12T01:40:41+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00"
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
   },
   {
    "id": "olx-1104072486",
@@ -12823,8 +12865,45 @@
    },
    "budget": "out",
    "first_seen": "2026-10-16T22:02:59+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 49400
+  },
+  {
+   "id": "olx-1118299802",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-salon-polska-oryginalny-przebieg-wysoka-wersja-wyposazenia-CID5-ID1dGgRA.html",
+   "title": "Toyota Auris *** Salon Polska * oryginalny przebieg * wysoka wersja wyposażenia ***",
+   "model": "Auris Hybrid",
+   "price": 52900,
+   "year": 2018,
+   "mileage": 91440,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Wierzchosławice",
+   "region": "Małopolskie",
+   "dist_km": 134,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/qgdh61leorxf-PL/image;s=400x300",
+   "created": "2026-12-11T13:37:33+01:00",
+   "valid_to": "2027-01-10T12:33:57+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 62553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1561,
+     1636,
+     1686
+    ],
+    "r60": [
+     1301,
+     1363,
+     1405
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1117750434",
@@ -13656,44 +13735,6 @@
    },
    "budget": "out",
    "first_seen": "2026-11-11T16:23:40+00:00",
-   "last_seen": "2026-11-23T00:59:00+00:00",
-   "prev_price": null,
-   "missing_since": "2026-11-25T14:39:17+00:00"
-  },
-  {
-   "id": "olx-1110572438",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybryda-serwis-aso-bez-korozji-super-stan-CID5-ID1d9QCG.html",
-   "title": "Toyota Auris * Hybryda * Serwis Aso * Bez korozji * Super Stan *",
-   "model": "Auris Hybrid",
-   "price": 49900,
-   "year": 2018,
-   "mileage": 235000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Zamość",
-   "region": "Lubelskie",
-   "dist_km": 304,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/1iis5q5yq0la2-PL/image;s=400x300",
-   "created": "2026-11-07T22:08:45+01:00",
-   "valid_to": "2026-12-07T21:07:04+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 59553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1486,
-     1561,
-     1611
-    ],
-    "r60": [
-     1238,
-     1301,
-     1342
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-07T23:43:20+00:00",
    "last_seen": "2026-11-23T00:59:00+00:00",
    "prev_price": null,
    "missing_since": "2026-11-25T14:39:17+00:00"
@@ -15097,8 +15138,44 @@
    },
    "budget": "out",
    "first_seen": "2026-10-30T15:08:12+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
+  },
+  {
+   "id": "olx-1118532366",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-prius-full-opcja-prestige-skory-jbl-grzane-fotele-full-led-hybryda-CID5-ID1dHfmC.html",
+   "title": "Toyota Prius Full Opcja PRESTIGE skóry JBL grzane fotele Full LED Hybryda",
+   "model": "Prius",
+   "price": 53900,
+   "year": 2017,
+   "mileage": 278000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Augustów",
+   "region": "Podlaskie",
+   "dist_km": 481,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/rnwsspelbxdn3-PL/image;s=400x300",
+   "created": "2026-12-12T12:28:56+01:00",
+   "valid_to": "2027-01-11T11:27:59+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 63553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1586,
+     1661,
+     1711
+    ],
+    "r60": [
+     1321,
+     1384,
+     1425
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-12T19:53:24+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1091139682",
@@ -15134,7 +15211,7 @@
    },
    "budget": "out",
    "first_seen": "2026-10-18T12:40:50+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -15171,7 +15248,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-21T21:44:29+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 48900
   },
   {
@@ -15208,7 +15285,7 @@
    },
    "budget": "out",
    "first_seen": "2026-10-30T20:54:35+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -15245,7 +15322,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-27T00:41:22+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 49900
   },
   {
@@ -15282,7 +15359,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-14T18:19:32+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -15319,7 +15396,7 @@
    },
    "budget": "out",
    "first_seen": "2026-10-22T20:13:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 54900
   },
   {
@@ -15356,7 +15433,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-28T16:59:54+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -15373,7 +15450,7 @@
    "city": "Ostrzeszów",
    "region": "Wielkopolskie",
    "dist_km": 150,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/0nybhftd8qjh-PL/image;s=400x300",
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/x2uq7kr3p3bb2-PL/image;s=400x300",
    "created": "2026-11-22T17:03:50+01:00",
    "valid_to": "2026-12-22T16:02:42+01:00",
    "business": false,
@@ -15393,192 +15470,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-23T00:59:00+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1113995896",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-1-8-hybrid-premium-lift-CID5-ID1doddK.html",
-   "title": "Toyota Auris 1.8 Hybrid Premium Lift",
-   "model": "Auris Hybrid",
-   "price": 43500,
-   "year": 2017,
-   "mileage": 168500,
-   "fuel": "Benzyna",
-   "lpg": false,
-   "city": "Warszawa",
-   "region": "Mazowieckie",
-   "dist_km": 256,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/bha2kbwtjzom2-PL/image;s=400x300",
-   "created": "2026-11-22T10:12:42+01:00",
-   "valid_to": "2026-12-22T10:15:37+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 53153,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1326,
-     1401,
-     1451
-    ],
-    "r60": [
-     1105,
-     1168,
-     1209
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-23T00:59:00+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 44500
-  },
-  {
-   "id": "olx-1112620925",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-hybrid-CID5-ID1dirvN.html",
-   "title": "Toyota Auris Toyota Auris hybrid",
-   "model": "Auris Hybrid",
-   "price": 58900,
-   "year": 2017,
-   "mileage": 83560,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Jabłonowo Pomorskie",
-   "region": "Kujawsko-pomorskie",
-   "dist_km": 348,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/tchmolue72ac1-PL/image;s=400x300",
-   "created": "2026-11-16T20:49:47+01:00",
-   "valid_to": "2026-12-16T19:48:56+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 68553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1711,
-     1785,
-     1835
-    ],
-    "r60": [
-     1425,
-     1488,
-     1529
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-17T13:39:49+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1115383146",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-swiezo-sprowadzony-oplacony-CID5-ID1du26K.html",
-   "title": "Toyota Auris Świeżo sprowadzony opłacony",
-   "model": "Auris Hybrid",
-   "price": 53900,
-   "year": 2017,
-   "mileage": 148000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Radom",
-   "region": "Mazowieckie",
-   "dist_km": 195,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/lorf869rqyu93-PL/image;s=400x300",
-   "created": "2026-11-28T11:00:57+01:00",
-   "valid_to": "2026-12-28T11:00:07+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 63553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1586,
-     1661,
-     1711
-    ],
-    "r60": [
-     1321,
-     1384,
-     1425
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-28T16:59:54+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1117600567",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-1-8-hybryda-CID5-ID1dDkXB.html",
-   "title": "Toyota Auris 1.8 hybryda",
-   "model": "Auris Hybrid",
-   "price": 45900,
-   "year": 2017,
-   "mileage": 209000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Kielce",
-   "region": "Świętokrzyskie",
-   "dist_km": 132,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/4bjqj69srh83-PL/image;s=400x300",
-   "created": "2026-12-08T14:27:48+01:00",
-   "valid_to": "2027-01-07T13:26:18+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 55553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1386,
-     1461,
-     1511
-    ],
-    "r60": [
-     1155,
-     1217,
-     1259
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-09T18:04:43+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1117180977",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-hybrid-hb-96-tys-km-zadbany-CID5-ID1dBzO1.html",
-   "title": "Toyota Auris Toyota Auris Hybrid hb 96 tys km zadbany",
-   "model": "Auris Hybrid",
-   "price": 53000,
-   "year": 2017,
-   "mileage": 96000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Ząbki",
-   "region": "Mazowieckie",
-   "dist_km": 268,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/bypqq10lxys12-PL/image;s=400x300",
-   "created": "2026-12-06T18:04:00+01:00",
-   "valid_to": "2027-01-05T17:02:13+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 62653,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1563,
-     1638,
-     1688
-    ],
-    "r60": [
-     1303,
-     1365,
-     1407
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-06T22:50:37+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -15615,8 +15507,156 @@
    },
    "budget": "out",
    "first_seen": "2026-11-28T00:07:57+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 56900
+  },
+  {
+   "id": "olx-1113995896",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-1-8-hybrid-premium-lift-CID5-ID1doddK.html",
+   "title": "Toyota Auris 1.8 Hybrid Premium Lift",
+   "model": "Auris Hybrid",
+   "price": 43500,
+   "year": 2017,
+   "mileage": 168500,
+   "fuel": "Benzyna",
+   "lpg": false,
+   "city": "Warszawa",
+   "region": "Mazowieckie",
+   "dist_km": 256,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/bha2kbwtjzom2-PL/image;s=400x300",
+   "created": "2026-11-22T10:12:42+01:00",
+   "valid_to": "2026-12-22T10:15:37+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 53153,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1326,
+     1401,
+     1451
+    ],
+    "r60": [
+     1105,
+     1168,
+     1209
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-23T00:59:00+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 44500
+  },
+  {
+   "id": "olx-1115383146",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-swiezo-sprowadzony-oplacony-CID5-ID1du26K.html",
+   "title": "Toyota Auris Świeżo sprowadzony opłacony",
+   "model": "Auris Hybrid",
+   "price": 53900,
+   "year": 2017,
+   "mileage": 148000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Radom",
+   "region": "Mazowieckie",
+   "dist_km": 195,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/lorf869rqyu93-PL/image;s=400x300",
+   "created": "2026-11-28T11:00:57+01:00",
+   "valid_to": "2026-12-28T11:00:07+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 63553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1586,
+     1661,
+     1711
+    ],
+    "r60": [
+     1321,
+     1384,
+     1425
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-28T16:59:54+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1117600567",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-1-8-hybryda-CID5-ID1dDkXB.html",
+   "title": "Toyota Auris 1.8 hybryda",
+   "model": "Auris Hybrid",
+   "price": 45900,
+   "year": 2017,
+   "mileage": 209000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Kielce",
+   "region": "Świętokrzyskie",
+   "dist_km": 132,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/4bjqj69srh83-PL/image;s=400x300",
+   "created": "2026-12-08T14:27:48+01:00",
+   "valid_to": "2027-01-07T13:26:18+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 55553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1386,
+     1461,
+     1511
+    ],
+    "r60": [
+     1155,
+     1217,
+     1259
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-09T18:04:43+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1117180977",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-hybrid-hb-96-tys-km-zadbany-CID5-ID1dBzO1.html",
+   "title": "Toyota Auris Toyota Auris Hybrid hb 96 tys km zadbany",
+   "model": "Auris Hybrid",
+   "price": 53000,
+   "year": 2017,
+   "mileage": 96000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Ząbki",
+   "region": "Mazowieckie",
+   "dist_km": 268,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/bypqq10lxys12-PL/image;s=400x300",
+   "created": "2026-12-06T18:04:00+01:00",
+   "valid_to": "2027-01-05T17:02:13+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 62653,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1563,
+     1638,
+     1688
+    ],
+    "r60": [
+     1303,
+     1365,
+     1407
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-06T22:50:37+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
   },
   {
    "id": "olx-1091185830",
@@ -15652,8 +15692,46 @@
    },
    "budget": "out",
    "first_seen": "2026-11-18T07:44:53+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
+  },
+  {
+   "id": "olx-1112620925",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-hybrid-CID5-ID1dirvN.html",
+   "title": "Toyota Auris Toyota Auris hybrid",
+   "model": "Auris Hybrid",
+   "price": 58900,
+   "year": 2017,
+   "mileage": 83560,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Jabłonowo Pomorskie",
+   "region": "Kujawsko-pomorskie",
+   "dist_km": 348,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/tchmolue72ac1-PL/image;s=400x300",
+   "created": "2026-11-16T20:49:47+01:00",
+   "valid_to": "2026-12-16T19:48:56+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 68553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1711,
+     1785,
+     1835
+    ],
+    "r60": [
+     1425,
+     1488,
+     1529
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-17T13:39:49+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "prev_price": null,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1111381260",
@@ -17704,6 +17782,42 @@
    "missing_since": "2026-10-17T09:03:40+00:00"
   },
   {
+   "id": "olx-1118603981",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-prius-2016-super-stan-CID5-ID1dHxZH.html",
+   "title": "Toyota Prius 2016 - super stan",
+   "model": "Prius",
+   "price": 45900,
+   "year": 2016,
+   "mileage": 114000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Wadowice",
+   "region": "Małopolskie",
+   "dist_km": 54,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/cr62egg9pc5c1-PL/image;s=400x300",
+   "created": "2026-12-12T18:05:33+01:00",
+   "valid_to": "2027-01-11T18:08:29+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 55553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1386,
+     1461,
+     1511
+    ],
+    "r60": [
+     1155,
+     1217,
+     1259
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-12T19:53:24+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00"
+  },
+  {
    "id": "olx-1001497404",
    "src": "OLX",
    "url": "https://www.olx.pl/d/oferta/toyota-prius-2016-125-tys-km-europa-CID5-ID15MbdV.html",
@@ -17737,7 +17851,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-08T20:38:01+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -17774,7 +17888,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-23T00:59:00+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 55900
   },
   {
@@ -17811,7 +17925,7 @@
    },
    "budget": "out",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -17848,7 +17962,7 @@
    },
    "budget": "out",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -17885,7 +17999,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 45000
   },
   {
@@ -17922,7 +18036,7 @@
    },
    "budget": "out",
    "first_seen": "2026-12-05T17:19:38+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -17959,45 +18073,8 @@
    },
    "budget": "out",
    "first_seen": "2026-10-17T09:03:40+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 51900
-  },
-  {
-   "id": "olx-1106279636",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-swietny-stan-navi-panoramiczny-dach-kamera-automat-CID5-ID1cRPRV.html",
-   "title": "Toyota Auris Świetny Stan Navi Panoramiczny Dach Kamera Automat",
-   "model": "Auris Hybrid",
-   "price": 49900,
-   "year": 2016,
-   "mileage": 158000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Radom",
-   "region": "Mazowieckie",
-   "dist_km": 195,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/qbmbh07ulhbh2-PL/image;s=400x300",
-   "created": "2026-10-20T22:06:51+02:00",
-   "valid_to": "2026-12-19T23:21:43+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 59553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1486,
-     1561,
-     1611
-    ],
-    "r60": [
-     1238,
-     1301,
-     1342
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-10-20T23:15:04+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 52900
   },
   {
    "id": "olx-1116460546",
@@ -18033,8 +18110,45 @@
    },
    "budget": "out",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
+  },
+  {
+   "id": "olx-1106279636",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-swietny-stan-navi-panoramiczny-dach-kamera-automat-CID5-ID1cRPRV.html",
+   "title": "Toyota Auris Świetny Stan Navi Panoramiczny Dach Kamera Automat",
+   "model": "Auris Hybrid",
+   "price": 49900,
+   "year": 2016,
+   "mileage": 158000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Radom",
+   "region": "Mazowieckie",
+   "dist_km": 195,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/qbmbh07ulhbh2-PL/image;s=400x300",
+   "created": "2026-10-20T22:06:51+02:00",
+   "valid_to": "2026-12-19T23:21:43+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 59553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1486,
+     1561,
+     1611
+    ],
+    "r60": [
+     1238,
+     1301,
+     1342
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-10-20T23:15:04+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 52900
   },
   {
    "id": "olx-1067412474",
@@ -18070,45 +18184,8 @@
    },
    "budget": "out",
    "first_seen": "2026-11-09T18:56:49+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
-  },
-  {
-   "id": "olx-1112128363",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-ii-hybrid-1-8-salon-polska-CID5-ID1dgnof.html",
-   "title": "Toyota Auris Toyota Auris II Hybrid 1.8 Salon Polska",
-   "model": "Auris Hybrid",
-   "price": 45000,
-   "year": 2016,
-   "mileage": 234668,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Warszawa",
-   "region": "Mazowieckie",
-   "dist_km": 251,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/xt49hgnd93b93-PL/image;s=400x300",
-   "created": "2026-11-14T15:24:46+01:00",
-   "valid_to": "2026-12-14T14:23:40+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 54653,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1364,
-     1439,
-     1488
-    ],
-    "r60": [
-     1136,
-     1199,
-     1240
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-14T18:19:32+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 47500
   },
   {
    "id": "olx-1115833559",
@@ -18144,8 +18221,45 @@
    },
    "budget": "out",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 35900
+  },
+  {
+   "id": "olx-1112128363",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-ii-hybrid-1-8-salon-polska-CID5-ID1dgnof.html",
+   "title": "Toyota Auris Toyota Auris II Hybrid 1.8 Salon Polska",
+   "model": "Auris Hybrid",
+   "price": 45000,
+   "year": 2016,
+   "mileage": 234668,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Warszawa",
+   "region": "Mazowieckie",
+   "dist_km": 251,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/xt49hgnd93b93-PL/image;s=400x300",
+   "created": "2026-11-14T15:24:46+01:00",
+   "valid_to": "2026-12-14T14:23:40+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 54653,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1364,
+     1439,
+     1488
+    ],
+    "r60": [
+     1136,
+     1199,
+     1240
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-14T18:19:32+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 47500
   },
   {
    "id": "olx-1113475474",
@@ -18181,7 +18295,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-19T23:07:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 38500
   },
   {
@@ -18218,44 +18332,7 @@
    },
    "budget": "out",
    "first_seen": "2026-10-23T13:37:03+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1117980594",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybryda-kamera-navi-pdc-salon-polska-i-wlasciciel-CID5-ID1dEWP4.html",
-   "title": "Toyota Auris Hybryda Kamera Navi PDC Salon Polska I Właściciel",
-   "model": "Auris Hybrid",
-   "price": 39500,
-   "year": 2016,
-   "mileage": 185000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Warszawa",
-   "region": "Mazowieckie",
-   "dist_km": 267,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/jfdqs98ru1ob2-PL/image;s=400x300",
-   "created": "2026-12-10T07:53:51+01:00",
-   "valid_to": "2027-01-09T06:52:29+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 49153,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1226,
-     1301,
-     1351
-    ],
-    "r60": [
-     1022,
-     1084,
-     1126
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-11T05:59:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -18272,7 +18349,7 @@
    "city": "Radom",
    "region": "Mazowieckie",
    "dist_km": 195,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/83ks8xgonfv42-PL/image;s=400x300",
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/fnvcg71wsb5e3-PL/image;s=400x300",
    "created": "2026-11-27T15:28:32+01:00",
    "valid_to": "2026-12-27T15:27:15+01:00",
    "business": true,
@@ -18292,7 +18369,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-28T00:07:57+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -18329,8 +18406,45 @@
    },
    "budget": "out",
    "first_seen": "2026-11-21T21:44:29+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 53900
+  },
+  {
+   "id": "olx-1117980594",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybryda-kamera-navi-pdc-salon-polska-i-wlasciciel-CID5-ID1dEWP4.html",
+   "title": "Toyota Auris Hybryda Kamera Navi PDC Salon Polska I Właściciel",
+   "model": "Auris Hybrid",
+   "price": 39500,
+   "year": 2016,
+   "mileage": 185000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Warszawa",
+   "region": "Mazowieckie",
+   "dist_km": 267,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/jfdqs98ru1ob2-PL/image;s=400x300",
+   "created": "2026-12-10T07:53:51+01:00",
+   "valid_to": "2027-01-09T06:52:29+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 49153,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1226,
+     1301,
+     1351
+    ],
+    "r60": [
+     1022,
+     1084,
+     1126
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-11T05:59:34+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
   },
   {
    "id": "olx-1117610039",
@@ -18366,44 +18480,8 @@
    },
    "budget": "out",
    "first_seen": "2026-12-09T18:04:43+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
-  },
-  {
-   "id": "olx-1090237446",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-2016r-hybryda-CID5-ID1bMvyV.html",
-   "title": "Toyota Auris Toyota Auris 2016r, hybryda",
-   "model": "Auris Hybrid",
-   "price": 38900,
-   "year": 2016,
-   "mileage": 198597,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Iława",
-   "region": "Warmińsko-mazurskie",
-   "dist_km": 372,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/fc0rc4mmi0tm2-PL/image;s=400x300",
-   "created": "2026-08-09T17:33:45+02:00",
-   "valid_to": "2027-01-10T20:39:14+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 48553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1211,
-     1286,
-     1336
-    ],
-    "r60": [
-     1010,
-     1072,
-     1114
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-12T01:40:41+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00"
   },
   {
    "id": "olx-1114471355",
@@ -18439,7 +18517,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -18476,8 +18554,45 @@
    },
    "budget": "out",
    "first_seen": "2026-11-29T13:35:37+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 49700
+  },
+  {
+   "id": "olx-1090237446",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-2016r-hybryda-CID5-ID1bMvyV.html",
+   "title": "Toyota Auris Toyota Auris 2016r, hybryda",
+   "model": "Auris Hybrid",
+   "price": 38900,
+   "year": 2016,
+   "mileage": 198597,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Iława",
+   "region": "Warmińsko-mazurskie",
+   "dist_km": 372,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/fc0rc4mmi0tm2-PL/image;s=400x300",
+   "created": "2026-08-09T17:33:45+02:00",
+   "valid_to": "2027-01-10T20:39:14+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 48553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1211,
+     1286,
+     1336
+    ],
+    "r60": [
+     1010,
+     1072,
+     1114
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1111520405",
@@ -21093,7 +21208,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-13T19:57:06+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -21130,7 +21245,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -21167,8 +21282,44 @@
    },
    "budget": "out",
    "first_seen": "2026-10-16T21:59:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 46400
+  },
+  {
+   "id": "olx-1118535746",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-prius-plus-hybrid-lpg-CID5-ID1dHgf8.html",
+   "title": "Toyota Prius Plus  Hybrid+LPG",
+   "model": "Prius+",
+   "price": 42500,
+   "year": 2015,
+   "mileage": 480000,
+   "fuel": "LPG",
+   "lpg": true,
+   "city": "Siedlce",
+   "region": "Mazowieckie",
+   "dist_km": 311,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/mm888h2ynxrv-PL/image;s=400x300",
+   "created": "2026-12-12T12:45:22+01:00",
+   "valid_to": "2027-01-11T12:47:23+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 47153,
+    "lpg_doliczone": 0,
+    "r48": [
+     1177,
+     1251,
+     1301
+    ],
+    "r60": [
+     980,
+     1043,
+     1084
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-12T19:53:24+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1113801456",
@@ -21204,7 +21355,710 @@
    },
    "budget": "out",
    "first_seen": "2026-11-21T21:44:29+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1115402030",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybrid-1-8-benzyna-raty-2015r-automat-kamera-led-zamiana-CID5-ID1du71k.html",
+   "title": "Toyota Auris Hybrid 1.8 Benzyna/Raty/2015r/Automat/Kamera/Led/Zamiana",
+   "model": "Auris Hybrid",
+   "price": 39900,
+   "year": 2015,
+   "mileage": 162000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Wrocław",
+   "region": "Dolnośląskie",
+   "dist_km": 169,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/xy2aucptag9e1-PL/image;s=400x300",
+   "created": "2026-11-28T12:38:46+01:00",
+   "valid_to": "2026-12-28T12:39:01+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 49553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1236,
+     1311,
+     1361
+    ],
+    "r60": [
+     1030,
+     1093,
+     1134
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-28T16:59:54+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1109011238",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybryda-1-8hsd-comfort-2015-hetchbeck-salon-polska-CID5-ID1d3iu2.html",
+   "title": "Toyota Auris Hybryda 1,8HSD Comfort 2015 Hetchbeck - Salon Polska",
+   "model": "Auris Hybrid",
+   "price": 47000,
+   "year": 2015,
+   "mileage": 211000,
+   "fuel": "Hybryda Plug-in",
+   "lpg": false,
+   "city": "Borki-Kosy",
+   "region": "Mazowieckie",
+   "dist_km": 309,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/gxwdahz5lojv1-PL/image;s=400x300",
+   "created": "2026-10-31T13:45:28+01:00",
+   "valid_to": "2027-01-03T20:58:46+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 56653,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1414,
+     1488,
+     1538
+    ],
+    "r60": [
+     1178,
+     1240,
+     1282
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-10-31T14:37:34+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 47600
+  },
+  {
+   "id": "olx-1116552932",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybrid-kamera-grzane-fotele-i-szyby-CID5-ID1dyVqg.html",
+   "title": "Toyota Auris hybrid ,kamera grzane fotele i szyby",
+   "model": "Auris Hybrid",
+   "price": 41500,
+   "year": 2015,
+   "mileage": 202900,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Piła",
+   "region": "Wielkopolskie",
+   "dist_km": 358,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/v7czeldi9hio-PL/image;s=400x300",
+   "created": "2026-12-03T14:43:37+01:00",
+   "valid_to": "2027-01-02T13:40:24+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 51153,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1276,
+     1351,
+     1401
+    ],
+    "r60": [
+     1064,
+     1126,
+     1168
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-04T13:56:34+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1116673346",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-auris-1-8-hybryd-lift-radar-kamera-navi-alu-17-039-super-stan-dobra-cena-CID5-ID1dzrKq.html",
+   "title": "Toyota Auris AURIS 1.8 HYBRYD LIFT Radar Kamera Navi Alu 17&#039; Super stan Dobra cena",
+   "model": "Auris Hybrid",
+   "price": 38900,
+   "year": 2015,
+   "mileage": 250000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Różanki",
+   "region": "Lubuskie",
+   "dist_km": 382,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/tzsr1osadpob-PL/image;s=400x300",
+   "created": "2026-12-04T08:35:52+01:00",
+   "valid_to": "2026-12-19T08:35:22+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 48553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1211,
+     1286,
+     1336
+    ],
+    "r60": [
+     1010,
+     1072,
+     1114
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-04T13:56:34+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1110334916",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-CID5-ID1d8QPG.html",
+   "title": "Toyota Auris",
+   "model": "Auris Hybrid",
+   "price": 39999,
+   "year": 2015,
+   "mileage": 158000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Kalisz",
+   "region": "Wielkopolskie",
+   "dist_km": 179,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/a00o4bvbw7nv3-PL/image;s=400x300",
+   "created": "2026-11-06T17:40:37+01:00",
+   "valid_to": "2027-01-06T11:44:43+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 49652,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1239,
+     1314,
+     1364
+    ],
+    "r60": [
+     1032,
+     1095,
+     1136
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-06T21:39:08+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1114281256",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-aso-bezwypadkowy-pelna-opcja-panorama-CID5-ID1dppsk.html",
+   "title": "Toyota Auris aso, bezwypadkowy, pełna opcja , panorama",
+   "model": "Auris Hybrid",
+   "price": 43500,
+   "year": 2015,
+   "mileage": 230000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Poznań",
+   "region": "Wielkopolskie",
+   "dist_km": 280,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/ahi7aesk1jv21-PL/image;s=400x300",
+   "created": "2026-11-23T14:53:48+01:00",
+   "valid_to": "2026-12-23T13:52:42+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 53153,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1326,
+     1401,
+     1451
+    ],
+    "r60": [
+     1105,
+     1168,
+     1209
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-27T00:41:22+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1116592070",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-full-led-panorama-asystenci-polskora-grzana-kamera-nawigacja-pdc-lift-CID5-ID1dz6Bv.html",
+   "title": "Toyota Auris Full_LED/Panorama/Asystenci/PółSkóra_Grzana/Kamera/Nawigacja/PDC/LIFT",
+   "model": "Auris Hybrid",
+   "price": 51700,
+   "year": 2015,
+   "mileage": 220000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Lublin",
+   "region": "Lubelskie",
+   "dist_km": 271,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/ij0xrmvh1h42-PL/image;s=400x300",
+   "created": "2026-12-03T18:33:04+01:00",
+   "valid_to": "2027-01-02T18:29:58+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 61353,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1531,
+     1606,
+     1656
+    ],
+    "r60": [
+     1276,
+     1338,
+     1380
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-04T13:56:34+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1115346472",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-1-8-hybrid-executive-xenon-kamera-navi-serwis-aso-CID5-ID1dtSze.html",
+   "title": "Toyota Auris Toyota Auris 1.8 Hybrid Executive, Xenon, Kamera, Navi, Serwis ASO",
+   "model": "Auris Hybrid",
+   "price": 43333,
+   "year": 2015,
+   "mileage": 224730,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Sosnowiec",
+   "region": "Śląskie",
+   "dist_km": 7,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/wp9kjg3pa4401-PL/image;s=400x300",
+   "created": "2026-11-28T00:55:46+01:00",
+   "valid_to": "2026-12-12T23:54:11+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 52986,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1322,
+     1397,
+     1447
+    ],
+    "r60": [
+     1102,
+     1164,
+     1206
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-28T00:07:57+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1114593119",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-hybryda-automat-dach-panoramiczny-kamera-aso-toyoty-2-klu-CID5-ID1dqIAn.html",
+   "title": "Toyota Auris Toyota Auris Hybryda Automat Dach panoramiczny kamera ASO Toyoty 2 klu",
+   "model": "Auris Hybrid",
+   "price": 35900,
+   "year": 2015,
+   "mileage": 335791,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Poznań",
+   "region": "Wielkopolskie",
+   "dist_km": 280,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/ztpz0r125phw2-PL/image;s=400x300",
+   "created": "2026-11-25T11:03:38+01:00",
+   "valid_to": "2026-12-25T10:00:09+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 45553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1137,
+     1211,
+     1261
+    ],
+    "r60": [
+     947,
+     1010,
+     1051
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-28T00:07:57+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 36900
+  },
+  {
+   "id": "olx-1104647356",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-1-8-hybrid-comfort-oryginalny-lakier-bezwypadkowy-CID5-ID1cKZeQ.html",
+   "title": "Toyota Auris Toyota Auris 1.8 Hybrid Comfort – Oryginalny lakier – Bezwypadkowy",
+   "model": "Auris Hybrid",
+   "price": 32800,
+   "year": 2015,
+   "mileage": 282000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Wieliczka",
+   "region": "Małopolskie",
+   "dist_km": 80,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/p4bro96knst43-PL/image;s=400x300",
+   "created": "2026-10-13T13:43:48+02:00",
+   "valid_to": "2026-12-18T15:40:14+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 42453,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1059,
+     1134,
+     1184
+    ],
+    "r60": [
+     883,
+     945,
+     987
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-10-16T21:59:52+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 33800
+  },
+  {
+   "id": "olx-1113099442",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-fv23-toyota-auris-hybryda-automat-CID5-ID1dks0O.html",
+   "title": "Toyota Auris FV23 Toyota Auris Hybryda Automat",
+   "model": "Auris Hybrid",
+   "price": 43050,
+   "year": 2015,
+   "mileage": 202578,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Rzeszów",
+   "region": "Podkarpackie",
+   "dist_km": 214,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/6b7opoe0kjdj2-PL/image;s=400x300",
+   "created": "2026-11-18T12:19:00+01:00",
+   "valid_to": "2026-12-18T12:18:20+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 52703,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1315,
+     1390,
+     1440
+    ],
+    "r60": [
+     1096,
+     1158,
+     1200
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-19T23:07:52+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1096814529",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-hybrid-1-8-hsd-premium-prestige-panorama-skora-kame-CID5-ID1ce7yW.html",
+   "title": "Toyota Auris Toyota Auris Hybrid 1.8 HSD Premium/Prestige | Panorama | Skóra | Kame",
+   "model": "Auris Hybrid",
+   "price": 45500,
+   "year": 2015,
+   "mileage": 188889,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Wrocław",
+   "region": "Dolnośląskie",
+   "dist_km": 167,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/oa5ksd0lyd3i1-PL/image;s=400x300",
+   "created": "2026-09-07T20:34:44+02:00",
+   "valid_to": "2026-12-31T12:39:10+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 55153,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1376,
+     1451,
+     1501
+    ],
+    "r60": [
+     1147,
+     1209,
+     1251
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-10-26T15:18:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1115229333",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-1oo-bezwypadkowa-oryginalny-lakier-oryginalny-przebieg-tylko-123oookm-CID5-ID1dto5T.html",
+   "title": "Toyota Auris 1OO% Bezwypadkowa-Oryginalny Lakier-Oryginalny Przebieg tylko 123OOOkm",
+   "model": "Auris Hybrid",
+   "price": 50900,
+   "year": 2015,
+   "mileage": 123000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Myślenice",
+   "region": "Małopolskie",
+   "dist_km": 81,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/k5wpybepgij91-PL/image;s=400x300",
+   "created": "2026-11-27T13:50:41+01:00",
+   "valid_to": "2026-12-27T12:48:22+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 60553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1511,
+     1586,
+     1636
+    ],
+    "r60": [
+     1259,
+     1321,
+     1363
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-28T00:07:57+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1113245127",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-1-8-hybrid-2015-automat-bezwypadkowa-CID5-ID1dl3Uz.html",
+   "title": "Toyota Auris Toyota Auris 1.8 Hybrid 2015 Automat Bezwypadkowa",
+   "model": "Auris Hybrid",
+   "price": 46000,
+   "year": 2015,
+   "mileage": 124792,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Kielce",
+   "region": "Świętokrzyskie",
+   "dist_km": 132,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/8a9e1nuolpsb2-PL/image;s=400x300",
+   "created": "2026-11-18T20:40:53+01:00",
+   "valid_to": "2026-12-18T19:39:26+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 55653,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1389,
+     1464,
+     1513
+    ],
+    "r60": [
+     1157,
+     1220,
+     1261
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-19T23:07:52+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 49000
+  },
+  {
+   "id": "olx-1113993515",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-2015-r-CID5-ID1docBl.html",
+   "title": "Toyota Auris 2015 r.",
+   "model": "Auris Hybrid",
+   "price": 47800,
+   "year": 2015,
+   "mileage": 110000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Zduńska Wola",
+   "region": "Łódzkie",
+   "dist_km": 149,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/q089ofzn2az13-PL/image;s=400x300",
+   "created": "2026-11-22T09:57:42+01:00",
+   "valid_to": "2026-12-22T10:01:37+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 57453,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1434,
+     1508,
+     1558
+    ],
+    "r60": [
+     1195,
+     1257,
+     1299
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-23T00:59:00+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1107970444",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-sliczny-kolor-amarant-bordo-perla-1-8i-hybryda-kamera-cofania-automat-CID5-ID1cYWJ2.html",
+   "title": "Toyota Auris Śliczny kolor amarant bordo perła 1.8i hybryda kamera cofania automat",
+   "model": "Auris Hybrid",
+   "price": 33900,
+   "year": 2015,
+   "mileage": 218000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Inowrocław",
+   "region": "Kujawsko-pomorskie",
+   "dist_km": 286,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/3oh6hwe4oyob3-PL/image;s=400x300",
+   "created": "2026-10-27T12:33:07+01:00",
+   "valid_to": "2026-12-26T12:28:12+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 43553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1087,
+     1162,
+     1211
+    ],
+    "r60": [
+     906,
+     968,
+     1010
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-10-27T14:41:33+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 33950
+  },
+  {
+   "id": "olx-1118354113",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybryda-elektryka-navi-kamera-pdc-serwis-lift-tablet-CID5-ID1dGuZz.html",
+   "title": "Toyota Auris HYBRYDA elektryka NAVI kamera PDC serwis LIFT tablet",
+   "model": "Auris Hybrid",
+   "price": 49999,
+   "year": 2015,
+   "mileage": 136200,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Poznań",
+   "region": "Wielkopolskie",
+   "dist_km": 277,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/76nsah7q8lys-PL/image;s=400x300",
+   "created": "2026-12-11T17:05:52+01:00",
+   "valid_to": "2027-01-10T16:04:17+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 59652,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1488,
+     1563,
+     1613
+    ],
+    "r60": [
+     1240,
+     1303,
+     1344
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1113751245",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/lexus-ct-2015-2016-bezwypadkowy-salon-pl-serwisowany-bdb-stan-led-CID5-ID1dnbzL.html",
+   "title": "Lexus CT 2015/2016 | BEZWYPADKOWY | Salon PL | Serwisowany | BDB STAN | LED",
+   "model": "Lexus CT",
+   "price": 51999,
+   "year": 2015,
+   "mileage": 163000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Kraków",
+   "region": "Małopolskie",
+   "dist_km": 69,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/5kik02sbe83j2-PL/image;s=400x300",
+   "created": "2026-11-20T21:28:43+01:00",
+   "valid_to": "2026-12-20T20:27:25+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 61652,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1538,
+     1613,
+     1663
+    ],
+    "r60": [
+     1282,
+     1344,
+     1386
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-21T21:44:29+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 53899
+  },
+  {
+   "id": "olx-1100780568",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/lexus-ct-lexus-ct200h-pierwszy-wlasciciel-stan-idealny-bezwypadkowy-97-000km-CID5-ID1cuLji.html",
+   "title": "Lexus CT Lexus CT200H Pierwszy właściciel, stan idealny, bezwypadkowy, 97.000km",
+   "model": "Lexus CT",
+   "price": 56900,
+   "year": 2015,
+   "mileage": 97000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Warszawa",
+   "region": "Mazowieckie",
+   "dist_km": 261,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/rk0t8vlsy1qu3-PL/image;s=400x300",
+   "created": "2026-09-26T00:19:43+02:00",
+   "valid_to": "2026-12-18T15:08:47+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 66553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1661,
+     1735,
+     1785
+    ],
+    "r60": [
+     1384,
+     1446,
+     1488
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-19T23:07:52+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -21242,562 +22096,8 @@
    "budget": "out",
    "first_seen": "2026-12-11T05:59:34+00:00",
    "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1115402030",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybrid-1-8-benzyna-raty-2015r-automat-kamera-led-zamiana-CID5-ID1du71k.html",
-   "title": "Toyota Auris Hybrid 1.8 Benzyna/Raty/2015r/Automat/Kamera/Led/Zamiana",
-   "model": "Auris Hybrid",
-   "price": 39900,
-   "year": 2015,
-   "mileage": 162000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Wrocław",
-   "region": "Dolnośląskie",
-   "dist_km": 169,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/xy2aucptag9e1-PL/image;s=400x300",
-   "created": "2026-11-28T12:38:46+01:00",
-   "valid_to": "2026-12-28T12:39:01+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 49553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1236,
-     1311,
-     1361
-    ],
-    "r60": [
-     1030,
-     1093,
-     1134
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-28T16:59:54+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1109011238",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybryda-1-8hsd-comfort-2015-hetchbeck-salon-polska-CID5-ID1d3iu2.html",
-   "title": "Toyota Auris Hybryda 1,8HSD Comfort 2015 Hetchbeck - Salon Polska",
-   "model": "Auris Hybrid",
-   "price": 47000,
-   "year": 2015,
-   "mileage": 211000,
-   "fuel": "Hybryda Plug-in",
-   "lpg": false,
-   "city": "Borki-Kosy",
-   "region": "Mazowieckie",
-   "dist_km": 309,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/gxwdahz5lojv1-PL/image;s=400x300",
-   "created": "2026-10-31T13:45:28+01:00",
-   "valid_to": "2027-01-03T20:58:46+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 56653,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1414,
-     1488,
-     1538
-    ],
-    "r60": [
-     1178,
-     1240,
-     1282
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-10-31T14:37:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 47600
-  },
-  {
-   "id": "olx-1116552932",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybrid-kamera-grzane-fotele-i-szyby-CID5-ID1dyVqg.html",
-   "title": "Toyota Auris hybrid ,kamera grzane fotele i szyby",
-   "model": "Auris Hybrid",
-   "price": 41500,
-   "year": 2015,
-   "mileage": 202900,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Piła",
-   "region": "Wielkopolskie",
-   "dist_km": 358,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/v7czeldi9hio-PL/image;s=400x300",
-   "created": "2026-12-03T14:43:37+01:00",
-   "valid_to": "2027-01-02T13:40:24+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 51153,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1276,
-     1351,
-     1401
-    ],
-    "r60": [
-     1064,
-     1126,
-     1168
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1110334916",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-CID5-ID1d8QPG.html",
-   "title": "Toyota Auris",
-   "model": "Auris Hybrid",
-   "price": 39999,
-   "year": 2015,
-   "mileage": 158000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Kalisz",
-   "region": "Wielkopolskie",
-   "dist_km": 179,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/a00o4bvbw7nv3-PL/image;s=400x300",
-   "created": "2026-11-06T17:40:37+01:00",
-   "valid_to": "2027-01-06T11:44:43+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 49652,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1239,
-     1314,
-     1364
-    ],
-    "r60": [
-     1032,
-     1095,
-     1136
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-06T21:39:08+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1114281256",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-aso-bezwypadkowy-pelna-opcja-panorama-CID5-ID1dppsk.html",
-   "title": "Toyota Auris aso, bezwypadkowy, pełna opcja , panorama",
-   "model": "Auris Hybrid",
-   "price": 43500,
-   "year": 2015,
-   "mileage": 230000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Poznań",
-   "region": "Wielkopolskie",
-   "dist_km": 280,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/ahi7aesk1jv21-PL/image;s=400x300",
-   "created": "2026-11-23T14:53:48+01:00",
-   "valid_to": "2026-12-23T13:52:42+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 53153,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1326,
-     1401,
-     1451
-    ],
-    "r60": [
-     1105,
-     1168,
-     1209
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-27T00:41:22+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1116592070",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-full-led-panorama-asystenci-polskora-grzana-kamera-nawigacja-pdc-lift-CID5-ID1dz6Bv.html",
-   "title": "Toyota Auris Full_LED/Panorama/Asystenci/PółSkóra_Grzana/Kamera/Nawigacja/PDC/LIFT",
-   "model": "Auris Hybrid",
-   "price": 51700,
-   "year": 2015,
-   "mileage": 220000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Lublin",
-   "region": "Lubelskie",
-   "dist_km": 271,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/ij0xrmvh1h42-PL/image;s=400x300",
-   "created": "2026-12-03T18:33:04+01:00",
-   "valid_to": "2027-01-02T18:29:58+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 61353,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1531,
-     1606,
-     1656
-    ],
-    "r60": [
-     1276,
-     1338,
-     1380
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1116673346",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-auris-1-8-hybryd-lift-radar-kamera-navi-alu-17-039-super-stan-dobra-cena-CID5-ID1dzrKq.html",
-   "title": "Toyota Auris AURIS 1.8 HYBRYD LIFT Radar Kamera Navi Alu 17&#039; Super stan Dobra cena",
-   "model": "Auris Hybrid",
-   "price": 38900,
-   "year": 2015,
-   "mileage": 250000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Różanki",
-   "region": "Lubuskie",
-   "dist_km": 382,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/tzsr1osadpob-PL/image;s=400x300",
-   "created": "2026-12-04T08:35:52+01:00",
-   "valid_to": "2026-12-19T08:35:22+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 48553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1211,
-     1286,
-     1336
-    ],
-    "r60": [
-     1010,
-     1072,
-     1114
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1115346472",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-1-8-hybrid-executive-xenon-kamera-navi-serwis-aso-CID5-ID1dtSze.html",
-   "title": "Toyota Auris Toyota Auris 1.8 Hybrid Executive, Xenon, Kamera, Navi, Serwis ASO",
-   "model": "Auris Hybrid",
-   "price": 43333,
-   "year": 2015,
-   "mileage": 224730,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Sosnowiec",
-   "region": "Śląskie",
-   "dist_km": 7,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/wp9kjg3pa4401-PL/image;s=400x300",
-   "created": "2026-11-28T00:55:46+01:00",
-   "valid_to": "2026-12-12T23:54:11+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 52986,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1322,
-     1397,
-     1447
-    ],
-    "r60": [
-     1102,
-     1164,
-     1206
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-28T00:07:57+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1114593119",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-hybryda-automat-dach-panoramiczny-kamera-aso-toyoty-2-klu-CID5-ID1dqIAn.html",
-   "title": "Toyota Auris Toyota Auris Hybryda Automat Dach panoramiczny kamera ASO Toyoty 2 klu",
-   "model": "Auris Hybrid",
-   "price": 35900,
-   "year": 2015,
-   "mileage": 335791,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Poznań",
-   "region": "Wielkopolskie",
-   "dist_km": 280,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/ztpz0r125phw2-PL/image;s=400x300",
-   "created": "2026-11-25T11:03:38+01:00",
-   "valid_to": "2026-12-25T10:00:09+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 45553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1137,
-     1211,
-     1261
-    ],
-    "r60": [
-     947,
-     1010,
-     1051
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-28T00:07:57+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 36900
-  },
-  {
-   "id": "olx-1104647356",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-1-8-hybrid-comfort-oryginalny-lakier-bezwypadkowy-CID5-ID1cKZeQ.html",
-   "title": "Toyota Auris Toyota Auris 1.8 Hybrid Comfort – Oryginalny lakier – Bezwypadkowy",
-   "model": "Auris Hybrid",
-   "price": 32800,
-   "year": 2015,
-   "mileage": 282000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Wieliczka",
-   "region": "Małopolskie",
-   "dist_km": 80,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/p4bro96knst43-PL/image;s=400x300",
-   "created": "2026-10-13T13:43:48+02:00",
-   "valid_to": "2026-12-18T15:40:14+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 42453,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1059,
-     1134,
-     1184
-    ],
-    "r60": [
-     883,
-     945,
-     987
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-10-16T21:59:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 33800
-  },
-  {
-   "id": "olx-1096814529",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-hybrid-1-8-hsd-premium-prestige-panorama-skora-kame-CID5-ID1ce7yW.html",
-   "title": "Toyota Auris Toyota Auris Hybrid 1.8 HSD Premium/Prestige | Panorama | Skóra | Kame",
-   "model": "Auris Hybrid",
-   "price": 45500,
-   "year": 2015,
-   "mileage": 188889,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Wrocław",
-   "region": "Dolnośląskie",
-   "dist_km": 167,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/oa5ksd0lyd3i1-PL/image;s=400x300",
-   "created": "2026-09-07T20:34:44+02:00",
-   "valid_to": "2026-12-31T12:39:10+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 55153,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1376,
-     1451,
-     1501
-    ],
-    "r60": [
-     1147,
-     1209,
-     1251
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-10-26T15:18:41+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1113099442",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-fv23-toyota-auris-hybryda-automat-CID5-ID1dks0O.html",
-   "title": "Toyota Auris FV23 Toyota Auris Hybryda Automat",
-   "model": "Auris Hybrid",
-   "price": 43050,
-   "year": 2015,
-   "mileage": 202578,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Rzeszów",
-   "region": "Podkarpackie",
-   "dist_km": 214,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/6b7opoe0kjdj2-PL/image;s=400x300",
-   "created": "2026-11-18T12:19:00+01:00",
-   "valid_to": "2026-12-18T12:18:20+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 52703,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1315,
-     1390,
-     1440
-    ],
-    "r60": [
-     1096,
-     1158,
-     1200
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-19T23:07:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1115229333",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-1oo-bezwypadkowa-oryginalny-lakier-oryginalny-przebieg-tylko-123oookm-CID5-ID1dto5T.html",
-   "title": "Toyota Auris 1OO% Bezwypadkowa-Oryginalny Lakier-Oryginalny Przebieg tylko 123OOOkm",
-   "model": "Auris Hybrid",
-   "price": 50900,
-   "year": 2015,
-   "mileage": 123000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Myślenice",
-   "region": "Małopolskie",
-   "dist_km": 81,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/ekkl8dej4py7-PL/image;s=400x300",
-   "created": "2026-11-27T13:50:41+01:00",
-   "valid_to": "2026-12-27T12:48:22+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 60553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1511,
-     1586,
-     1636
-    ],
-    "r60": [
-     1259,
-     1321,
-     1363
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-28T00:07:57+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1113245127",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-1-8-hybrid-2015-automat-bezwypadkowa-CID5-ID1dl3Uz.html",
-   "title": "Toyota Auris Toyota Auris 1.8 Hybrid 2015 Automat Bezwypadkowa",
-   "model": "Auris Hybrid",
-   "price": 46000,
-   "year": 2015,
-   "mileage": 124792,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Kielce",
-   "region": "Świętokrzyskie",
-   "dist_km": 132,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/8a9e1nuolpsb2-PL/image;s=400x300",
-   "created": "2026-11-18T20:40:53+01:00",
-   "valid_to": "2026-12-18T19:39:26+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 55653,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1389,
-     1464,
-     1513
-    ],
-    "r60": [
-     1157,
-     1220,
-     1261
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-19T23:07:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 49000
-  },
-  {
-   "id": "olx-1107970444",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-sliczny-kolor-amarant-bordo-perla-1-8i-hybryda-kamera-cofania-automat-CID5-ID1cYWJ2.html",
-   "title": "Toyota Auris Śliczny kolor amarant bordo perła 1.8i hybryda kamera cofania automat",
-   "model": "Auris Hybrid",
-   "price": 33950,
-   "year": 2015,
-   "mileage": 218000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Inowrocław",
-   "region": "Kujawsko-pomorskie",
-   "dist_km": 286,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/ck3pl9rbgreo1-PL/image;s=400x300",
-   "created": "2026-10-27T12:33:07+01:00",
-   "valid_to": "2026-12-26T12:28:12+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 43603,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1088,
-     1163,
-     1213
-    ],
-    "r60": [
-     907,
-     969,
-     1011
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-10-27T14:41:33+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 33999
+   "prev_price": null,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1112176341",
@@ -21834,43 +22134,8 @@
    "budget": "out",
    "first_seen": "2026-11-20T17:02:27+00:00",
    "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 46500
-  },
-  {
-   "id": "olx-1118354113",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybryda-elektryka-navi-kamera-pdc-serwis-lift-tablet-CID5-ID1dGuZz.html",
-   "title": "Toyota Auris HYBRYDA elektryka NAVI kamera PDC serwis LIFT tablet",
-   "model": "Auris Hybrid",
-   "price": 49999,
-   "year": 2015,
-   "mileage": 136200,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Poznań",
-   "region": "Wielkopolskie",
-   "dist_km": 277,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/29keezoreuwd1-PL/image;s=400x300",
-   "created": "2026-12-11T17:05:52+01:00",
-   "valid_to": "2027-01-10T16:04:17+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 59652,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1488,
-     1563,
-     1613
-    ],
-    "r60": [
-     1240,
-     1303,
-     1344
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-12T01:40:41+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00"
+   "prev_price": 46500,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1114051006",
@@ -21907,81 +22172,8 @@
    "budget": "out",
    "first_seen": "2026-11-23T00:59:00+00:00",
    "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 44400
-  },
-  {
-   "id": "olx-1113751245",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/lexus-ct-2015-2016-bezwypadkowy-salon-pl-serwisowany-bdb-stan-led-CID5-ID1dnbzL.html",
-   "title": "Lexus CT 2015/2016 | BEZWYPADKOWY | Salon PL | Serwisowany | BDB STAN | LED",
-   "model": "Lexus CT",
-   "price": 51999,
-   "year": 2015,
-   "mileage": 163000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Kraków",
-   "region": "Małopolskie",
-   "dist_km": 69,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/7yo3j0yrwo2z2-PL/image;s=400x300",
-   "created": "2026-11-20T21:28:43+01:00",
-   "valid_to": "2026-12-20T20:27:25+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 61652,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1538,
-     1613,
-     1663
-    ],
-    "r60": [
-     1282,
-     1344,
-     1386
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-21T21:44:29+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 53899
-  },
-  {
-   "id": "olx-1100780568",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/lexus-ct-lexus-ct200h-pierwszy-wlasciciel-stan-idealny-bezwypadkowy-97-000km-CID5-ID1cuLji.html",
-   "title": "Lexus CT Lexus CT200H Pierwszy właściciel, stan idealny, bezwypadkowy, 97.000km",
-   "model": "Lexus CT",
-   "price": 56900,
-   "year": 2015,
-   "mileage": 97000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Warszawa",
-   "region": "Mazowieckie",
-   "dist_km": 261,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/rk0t8vlsy1qu3-PL/image;s=400x300",
-   "created": "2026-09-26T00:19:43+02:00",
-   "valid_to": "2026-12-18T15:08:47+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 66553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1661,
-     1735,
-     1785
-    ],
-    "r60": [
-     1384,
-     1446,
-     1488
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-19T23:07:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
+   "prev_price": 44400,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1104300844",
@@ -22469,44 +22661,6 @@
    },
    "budget": "out",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-07T08:37:31+00:00",
-   "prev_price": null,
-   "missing_since": "2026-12-08T02:21:22+00:00"
-  },
-  {
-   "id": "olx-1113993515",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-2015-r-CID5-ID1docBl.html",
-   "title": "Toyota Auris 2015 r.",
-   "model": "Auris Hybrid",
-   "price": 47800,
-   "year": 2015,
-   "mileage": 110000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Zduńska Wola",
-   "region": "Łódzkie",
-   "dist_km": 149,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/q089ofzn2az13-PL/image;s=400x300",
-   "created": "2026-11-22T09:57:42+01:00",
-   "valid_to": "2026-12-22T10:01:37+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 57453,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1434,
-     1508,
-     1558
-    ],
-    "r60": [
-     1195,
-     1257,
-     1299
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-23T00:59:00+00:00",
    "last_seen": "2026-12-07T08:37:31+00:00",
    "prev_price": null,
    "missing_since": "2026-12-08T02:21:22+00:00"
@@ -24486,43 +24640,6 @@
    "missing_since": "2026-10-17T09:03:40+00:00"
   },
   {
-   "id": "olx-1117828544",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybrid-1-8-benzyna-raty-2014r-automat-kamera-led-zamiana-CID5-ID1dEigE.html",
-   "title": "Toyota Auris Hybrid 1.8 Benzyna/Raty/2014r/Automat/Kamera/Led/Zamiana",
-   "model": "Auris Hybrid",
-   "price": 33900,
-   "year": 2014,
-   "mileage": 307000,
-   "fuel": "Elektryczny",
-   "lpg": false,
-   "city": "Wrocław",
-   "region": "Dolnośląskie",
-   "dist_km": 169,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/fa8yu401tkkn-PL/image;s=400x300",
-   "created": "2026-12-09T14:39:55+01:00",
-   "valid_to": "2027-01-08T14:40:09+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 43553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1087,
-     1162,
-     1211
-    ],
-    "r60": [
-     906,
-     968,
-     1010
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-09T18:04:43+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
    "id": "olx-1115073646",
    "src": "OLX",
    "url": "https://www.olx.pl/d/oferta/toyota-auris-bogata-wersja-sam-parkuje-pol-skory-kamera-cofania-grzane-fotele-CID5-ID1dsJAO.html",
@@ -24556,8 +24673,45 @@
    },
    "budget": "out",
    "first_seen": "2026-11-27T00:41:22+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 35900
+  },
+  {
+   "id": "olx-1115647598",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-ii-1-8-hybrid-2014-automat-e-cvt-CID5-ID1dw8U6.html",
+   "title": "Toyota Auris Toyota Auris II 1.8 Hybrid | 2014 | Automat (e-CVT)",
+   "model": "Auris Hybrid",
+   "price": 34000,
+   "year": 2014,
+   "mileage": 241305,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Zamość",
+   "region": "Lubelskie",
+   "dist_km": 304,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/4r3xqrxdzgzs2-PL/image;s=400x300",
+   "created": "2026-11-29T17:45:55+01:00",
+   "valid_to": "2026-12-29T16:44:49+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 43653,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1089,
+     1164,
+     1214
+    ],
+    "r60": [
+     908,
+     970,
+     1012
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-04T13:56:34+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
   },
   {
    "id": "olx-1116600845",
@@ -24593,45 +24747,45 @@
    },
    "budget": "out",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
-   "id": "olx-1115647598",
+   "id": "olx-1108119835",
    "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-toyota-auris-ii-1-8-hybrid-2014-automat-e-cvt-CID5-ID1dw8U6.html",
-   "title": "Toyota Auris Toyota Auris II 1.8 Hybrid | 2014 | Automat (e-CVT)",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-active-opony-wielosezonowe-sprawdzona-bateria-CID5-ID1cZyAz.html",
+   "title": "Toyota Auris Active | Opony wielosezonowe | Sprawdzona bateria",
    "model": "Auris Hybrid",
-   "price": 34000,
+   "price": 38800,
    "year": 2014,
-   "mileage": 241305,
+   "mileage": 236000,
    "fuel": "CNG i Hybryda",
    "lpg": false,
-   "city": "Zamość",
-   "region": "Lubelskie",
-   "dist_km": 304,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/2opoxqpzy85i1-PL/image;s=400x300",
-   "created": "2026-11-29T17:45:55+01:00",
-   "valid_to": "2026-12-29T16:44:49+01:00",
+   "city": "Warszawa",
+   "region": "Mazowieckie",
+   "dist_km": 259,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/3g6ig4grzavk1-PL/image;s=400x300",
+   "created": "2026-10-27T20:17:40+01:00",
+   "valid_to": "2026-12-27T12:19:48+01:00",
    "business": false,
    "koszt": {
-    "koszt": 43653,
+    "koszt": 48453,
     "lpg_doliczone": 5000,
     "r48": [
-     1089,
-     1164,
-     1214
+     1209,
+     1284,
+     1334
     ],
     "r60": [
-     908,
-     970,
-     1012
+     1007,
+     1070,
+     1111
     ]
    },
    "budget": "out",
-   "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
+   "first_seen": "2026-10-27T20:49:21+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 38850
   },
   {
    "id": "olx-1111962080",
@@ -24667,45 +24821,8 @@
    },
    "budget": "out",
    "first_seen": "2026-11-23T00:59:00+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
-  },
-  {
-   "id": "olx-1108119835",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-active-opony-wielosezonowe-sprawdzona-bateria-CID5-ID1cZyAz.html",
-   "title": "Toyota Auris Active | Opony wielosezonowe | Sprawdzona bateria",
-   "model": "Auris Hybrid",
-   "price": 38800,
-   "year": 2014,
-   "mileage": 236000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Warszawa",
-   "region": "Mazowieckie",
-   "dist_km": 259,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/08u6wnvxrwz51-PL/image;s=400x300",
-   "created": "2026-10-27T20:17:40+01:00",
-   "valid_to": "2026-12-27T12:19:48+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 48453,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1209,
-     1284,
-     1334
-    ],
-    "r60": [
-     1007,
-     1070,
-     1111
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-10-27T20:49:21+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 38850
   },
   {
    "id": "olx-1114232609",
@@ -24741,7 +24858,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 34990
   },
   {
@@ -24778,45 +24895,8 @@
    },
    "budget": "out",
    "first_seen": "2026-10-22T13:56:02+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 34800
-  },
-  {
-   "id": "olx-1112141488",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-auris-1-8-hybrid-voll-serwis-kamera-navi-pdc-CID5-ID1dgqNV.html",
-   "title": "Toyota Auris Auris 1.8 Hybrid Voll Serwis Kamera Navi Pdc",
-   "model": "Auris Hybrid",
-   "price": 37500,
-   "year": 2014,
-   "mileage": 234000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Wieniawa",
-   "region": "Mazowieckie",
-   "dist_km": 175,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/73ha6gtyuaib3-PL/image;s=400x300",
-   "created": "2026-11-14T16:23:18+01:00",
-   "valid_to": "2026-12-14T16:22:36+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 47153,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1177,
-     1251,
-     1301
-    ],
-    "r60": [
-     980,
-     1043,
-     1084
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-14T18:19:32+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 38800
   },
   {
    "id": "olx-1115281663",
@@ -24852,7 +24932,81 @@
    },
    "budget": "out",
    "first_seen": "2026-11-28T00:07:57+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1112141488",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-auris-1-8-hybrid-voll-serwis-kamera-navi-pdc-CID5-ID1dgqNV.html",
+   "title": "Toyota Auris Auris 1.8 Hybrid Voll Serwis Kamera Navi Pdc",
+   "model": "Auris Hybrid",
+   "price": 37500,
+   "year": 2014,
+   "mileage": 234000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Wieniawa",
+   "region": "Mazowieckie",
+   "dist_km": 175,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/73ha6gtyuaib3-PL/image;s=400x300",
+   "created": "2026-11-14T16:23:18+01:00",
+   "valid_to": "2026-12-14T16:22:36+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 47153,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1177,
+     1251,
+     1301
+    ],
+    "r60": [
+     980,
+     1043,
+     1084
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-14T18:19:32+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 38800
+  },
+  {
+   "id": "olx-1084470479",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-auris-touring-sports-1-8-hybrid-lounge-bez-rdzy-zadbana-CID5-ID1bokjl.html",
+   "title": "Toyota Auris Auris Touring Sports 1.8 Hybrid Lounge, bez rdzy, zadbana",
+   "model": "Auris Hybrid",
+   "price": 41150,
+   "year": 2014,
+   "mileage": 244000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Warszawa",
+   "region": "Mazowieckie",
+   "dist_km": 267,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/mp86g7ol1hne-PL/image;s=400x300",
+   "created": "2026-07-09T13:33:05+02:00",
+   "valid_to": "2026-12-19T11:33:50+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 50803,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1268,
+     1342,
+     1392
+    ],
+    "r60": [
+     1056,
+     1119,
+     1160
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-19T23:07:52+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -24889,44 +25043,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-27T00:41:22+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1084470479",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-auris-touring-sports-1-8-hybrid-lounge-bez-rdzy-zadbana-CID5-ID1bokjl.html",
-   "title": "Toyota Auris Auris Touring Sports 1.8 Hybrid Lounge, bez rdzy, zadbana",
-   "model": "Auris Hybrid",
-   "price": 41150,
-   "year": 2014,
-   "mileage": 244000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Warszawa",
-   "region": "Mazowieckie",
-   "dist_km": 267,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/mp86g7ol1hne-PL/image;s=400x300",
-   "created": "2026-07-09T13:33:05+02:00",
-   "valid_to": "2026-12-19T11:33:50+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 50803,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1268,
-     1342,
-     1392
-    ],
-    "r60": [
-     1056,
-     1119,
-     1160
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-19T23:07:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -24943,7 +25060,7 @@
    "city": "Ujście",
    "region": "Wielkopolskie",
    "dist_km": 348,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/2sicdmpxnbqg1-PL/image;s=400x300",
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/spxyx0dk0pgg1-PL/image;s=400x300",
    "created": "2026-11-24T13:38:28+01:00",
    "valid_to": "2026-12-24T13:35:16+01:00",
    "business": true,
@@ -24963,7 +25080,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -25000,7 +25117,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-15T21:08:00+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -25037,7 +25154,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-19T23:07:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -25074,7 +25191,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-19T23:07:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -25111,45 +25228,45 @@
    },
    "budget": "out",
    "first_seen": "2026-10-16T21:59:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 44900
   },
   {
-   "id": "olx-1118058704",
+   "id": "olx-1114284156",
    "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-1-8-hibryd-panorama-kamera-navi-CID5-ID1dFg8U.html",
-   "title": "Toyota Auris 1.8 Hibryd  Panorama Kamera Navi",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-zamiana-CID5-ID1dpqd6.html",
+   "title": "Toyota Auris zamiana",
    "model": "Auris Hybrid",
-   "price": 39999,
+   "price": 46900,
    "year": 2014,
-   "mileage": 200100,
+   "mileage": 60093,
    "fuel": "CNG i Hybryda",
    "lpg": false,
-   "city": "Wieniawa",
+   "city": "Pruszków",
    "region": "Mazowieckie",
-   "dist_km": 175,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/gi5loy7y9fyb1-PL/image;s=400x300",
-   "created": "2026-12-10T14:44:59+01:00",
-   "valid_to": "2027-01-09T14:42:19+01:00",
-   "business": true,
+   "dist_km": 246,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/at4u2nxcky9g-PL/image;s=400x300",
+   "created": "2026-11-23T15:08:59+01:00",
+   "valid_to": "2026-12-23T14:07:35+01:00",
+   "business": false,
    "koszt": {
-    "koszt": 49652,
+    "koszt": 56553,
     "lpg_doliczone": 5000,
     "r48": [
-     1239,
-     1314,
-     1364
+     1411,
+     1486,
+     1536
     ],
     "r60": [
-     1032,
-     1095,
-     1136
+     1176,
+     1238,
+     1280
     ]
    },
    "budget": "out",
-   "first_seen": "2026-12-11T05:59:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
+   "first_seen": "2026-11-25T14:39:17+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 47777
   },
   {
    "id": "olx-1115905479",
@@ -25165,7 +25282,7 @@
    "city": "Otwock",
    "region": "Mazowieckie",
    "dist_km": 257,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/78rrmlkn95z5-PL/image;s=400x300",
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/rb3qpwe0nmgk1-PL/image;s=400x300",
    "created": "2026-11-30T18:05:01+01:00",
    "valid_to": "2026-12-24T18:04:06+01:00",
    "business": true,
@@ -25185,7 +25302,7 @@
    },
    "budget": "out",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 39900
   },
   {
@@ -25222,44 +25339,45 @@
    },
    "budget": "out",
    "first_seen": "2026-11-22T07:08:56+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 39900
   },
   {
-   "id": "olx-1098292076",
+   "id": "olx-1118058704",
    "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-jak-nowamozliwa-zamianapo-oplatachbezwypadkowafabryczny-lakier-CID5-ID1ckjVk.html",
-   "title": "Toyota Auris Jak Nowa*MOŻLIWA ZAMIANA*Po Opłatach*Bezwypadkowa*Fabryczny Lakier",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-1-8-hibryd-panorama-kamera-navi-CID5-ID1dFg8U.html",
+   "title": "Toyota Auris 1.8 Hibryd  Panorama Kamera Navi",
    "model": "Auris Hybrid",
-   "price": 42900,
+   "price": 39999,
    "year": 2014,
-   "mileage": 120000,
+   "mileage": 200100,
    "fuel": "CNG i Hybryda",
    "lpg": false,
-   "city": "Sieradz",
-   "region": "Łódzkie",
-   "dist_km": 149,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/d477vlicn3pm-PL/image;s=400x300",
-   "created": "2026-09-14T20:45:47+02:00",
-   "valid_to": "2027-06-09T18:53:04+02:00",
-   "business": false,
+   "city": "Wieniawa",
+   "region": "Mazowieckie",
+   "dist_km": 175,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/gi5loy7y9fyb1-PL/image;s=400x300",
+   "created": "2026-12-10T14:44:59+01:00",
+   "valid_to": "2027-01-09T14:42:19+01:00",
+   "business": true,
    "koszt": {
-    "koszt": 52553,
+    "koszt": 49652,
     "lpg_doliczone": 5000,
     "r48": [
-     1311,
-     1386,
-     1436
+     1239,
+     1314,
+     1364
     ],
     "r60": [
-     1093,
-     1155,
-     1197
+     1032,
+     1095,
+     1136
     ]
    },
    "budget": "out",
-   "first_seen": "2026-12-12T01:40:41+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00"
+   "first_seen": "2026-12-11T05:59:34+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
   },
   {
    "id": "olx-1114439943",
@@ -25295,7 +25413,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -25332,8 +25450,83 @@
    },
    "budget": "out",
    "first_seen": "2026-10-16T22:04:25+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 54000
+  },
+  {
+   "id": "olx-1117828544",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-hybrid-1-8-benzyna-raty-2014r-automat-kamera-led-zamiana-CID5-ID1dEigE.html",
+   "title": "Toyota Auris Hybrid 1.8 Benzyna/Raty/2014r/Automat/Kamera/Led/Zamiana",
+   "model": "Auris Hybrid",
+   "price": 33900,
+   "year": 2014,
+   "mileage": 307000,
+   "fuel": "Elektryczny",
+   "lpg": false,
+   "city": "Wrocław",
+   "region": "Dolnośląskie",
+   "dist_km": 169,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/fa8yu401tkkn-PL/image;s=400x300",
+   "created": "2026-12-09T14:39:55+01:00",
+   "valid_to": "2027-01-08T14:40:09+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 43553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1087,
+     1162,
+     1211
+    ],
+    "r60": [
+     906,
+     968,
+     1010
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-09T18:04:43+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "prev_price": null,
+   "missing_since": "2026-12-12T19:53:24+00:00"
+  },
+  {
+   "id": "olx-1098292076",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-jak-nowamozliwa-zamianapo-oplatachbezwypadkowafabryczny-lakier-CID5-ID1ckjVk.html",
+   "title": "Toyota Auris Jak Nowa*MOŻLIWA ZAMIANA*Po Opłatach*Bezwypadkowa*Fabryczny Lakier",
+   "model": "Auris Hybrid",
+   "price": 42900,
+   "year": 2014,
+   "mileage": 120000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Sieradz",
+   "region": "Łódzkie",
+   "dist_km": 149,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/d477vlicn3pm-PL/image;s=400x300",
+   "created": "2026-09-14T20:45:47+02:00",
+   "valid_to": "2027-06-09T18:53:04+02:00",
+   "business": false,
+   "koszt": {
+    "koszt": 52553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1311,
+     1386,
+     1436
+    ],
+    "r60": [
+     1093,
+     1155,
+     1197
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1111918166",
@@ -25484,44 +25677,6 @@
    "first_seen": "2026-11-25T14:39:17+00:00",
    "last_seen": "2026-12-09T18:04:43+00:00",
    "prev_price": null,
-   "missing_since": "2026-12-11T05:59:34+00:00"
-  },
-  {
-   "id": "olx-1114284156",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-stan-bardzo-dobry-maly-przebieg-59-tys-CID5-ID1dpqd6.html",
-   "title": "Toyota Auris stan bardzo dobry mały przebieg 59 tys",
-   "model": "Auris Hybrid",
-   "price": 46900,
-   "year": 2014,
-   "mileage": 59893,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Pruszków",
-   "region": "Mazowieckie",
-   "dist_km": 246,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/b8clicfuhj6h3-PL/image;s=400x300",
-   "created": "2026-11-23T15:08:59+01:00",
-   "valid_to": "2026-12-23T14:07:35+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 56553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1411,
-     1486,
-     1536
-    ],
-    "r60": [
-     1176,
-     1238,
-     1280
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-09T18:04:43+00:00",
-   "prev_price": 47777,
    "missing_since": "2026-12-11T05:59:34+00:00"
   },
   {
@@ -27643,7 +27798,7 @@
    },
    "budget": "out",
    "first_seen": "2026-10-31T20:06:48+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 34900
   },
   {
@@ -27680,7 +27835,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -27717,45 +27872,8 @@
    },
    "budget": "out",
    "first_seen": "2026-10-16T21:59:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 47900
-  },
-  {
-   "id": "olx-1111665878",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-prius-7osob-acc-full-led-prywatny-plus-panorama-podgrzewane-fotele-udokemnto-CID5-ID1der4O.html",
-   "title": "Toyota Prius+ 7osób/ACC/FULL_LED/Prywatny/PLUS/Panorama/Podgrzewane_Fotele/udokemnto",
-   "model": "Prius+",
-   "price": 49999,
-   "year": 2013,
-   "mileage": 230000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Lublin",
-   "region": "Lubelskie",
-   "dist_km": 271,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/hhl0qb05r0d13-PL/image;s=400x300",
-   "created": "2026-11-12T12:32:48+01:00",
-   "valid_to": "2026-12-12T12:29:06+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 59652,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1488,
-     1563,
-     1613
-    ],
-    "r60": [
-     1240,
-     1303,
-     1344
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-12T16:54:47+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 48900
   },
   {
    "id": "olx-1042407720",
@@ -27791,7 +27909,8 @@
    },
    "budget": "out",
    "first_seen": "2026-12-12T01:40:41+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00"
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
   },
   {
    "id": "olx-1099765771",
@@ -27827,7 +27946,7 @@
    },
    "budget": "out",
    "first_seen": "2026-10-16T21:59:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 39900
   },
   {
@@ -27864,7 +27983,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-19T23:07:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 39900
   },
   {
@@ -27901,7 +28020,7 @@
    },
    "budget": "out",
    "first_seen": "2026-10-16T21:59:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 33500
   },
   {
@@ -27938,7 +28057,7 @@
    },
    "budget": "out",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -27975,44 +28094,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1118017366",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-ts-1-8-hybrid-executvie-jbl-navi-CID5-ID1dF5oa.html",
-   "title": "Toyota Auris TS 1,8 Hybrid Executvie JBL NAVI",
-   "model": "Auris Hybrid",
-   "price": 37500,
-   "year": 2013,
-   "mileage": 274000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Świdnik",
-   "region": "Lubelskie",
-   "dist_km": 279,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/065pkvtgoscv-PL/image;s=400x300",
-   "created": "2026-12-10T11:35:46+01:00",
-   "valid_to": "2027-01-09T11:35:47+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 47153,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1177,
-     1251,
-     1301
-    ],
-    "r60": [
-     980,
-     1043,
-     1084
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-11T05:59:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -28049,7 +28131,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-23T00:59:00+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -28086,7 +28168,8 @@
    },
    "budget": "out",
    "first_seen": "2026-12-12T01:40:41+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00"
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
   },
   {
    "id": "olx-1118432862",
@@ -28122,7 +28205,8 @@
    },
    "budget": "out",
    "first_seen": "2026-12-12T01:40:41+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00"
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
   },
   {
    "id": "olx-1116797174",
@@ -28158,45 +28242,8 @@
    },
    "budget": "out",
    "first_seen": "2026-12-05T17:19:38+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
-  },
-  {
-   "id": "olx-1112148395",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-auris-model-2014-bogata-opcja-biala-perla-CID5-ID1dgsBl.html",
-   "title": "Toyota Auris Model 2014* Bogata opcja* Biała perła",
-   "model": "Auris Hybrid",
-   "price": 37990,
-   "year": 2013,
-   "mileage": 212000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Bydgoszcz",
-   "region": "Kujawsko-pomorskie",
-   "dist_km": 327,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/ydtkc87g12502-PL/image;s=400x300",
-   "created": "2026-11-14T16:57:54+01:00",
-   "valid_to": "2026-12-14T16:56:50+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 47643,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1189,
-     1264,
-     1314
-    ],
-    "r60": [
-     991,
-     1053,
-     1095
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 38300
   },
   {
    "id": "olx-1112103450",
@@ -28232,7 +28279,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-15T15:43:57+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 37900
   },
   {
@@ -28269,8 +28316,122 @@
    },
    "budget": "out",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 46000
+  },
+  {
+   "id": "olx-1111665878",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-prius-7osob-acc-full-led-prywatny-plus-panorama-podgrzewane-fotele-udokemnto-CID5-ID1der4O.html",
+   "title": "Toyota Prius+ 7osób/ACC/FULL_LED/Prywatny/PLUS/Panorama/Podgrzewane_Fotele/udokemnto",
+   "model": "Prius+",
+   "price": 49999,
+   "year": 2013,
+   "mileage": 230000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Lublin",
+   "region": "Lubelskie",
+   "dist_km": 271,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/hhl0qb05r0d13-PL/image;s=400x300",
+   "created": "2026-11-12T12:32:48+01:00",
+   "valid_to": "2026-12-12T12:29:06+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 59652,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1488,
+     1563,
+     1613
+    ],
+    "r60": [
+     1240,
+     1303,
+     1344
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-12T16:54:47+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "prev_price": 48900,
+   "missing_since": "2026-12-12T19:53:24+00:00"
+  },
+  {
+   "id": "olx-1118017366",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-ts-1-8-hybrid-executvie-jbl-navi-CID5-ID1dF5oa.html",
+   "title": "Toyota Auris TS 1,8 Hybrid Executvie JBL NAVI",
+   "model": "Auris Hybrid",
+   "price": 37500,
+   "year": 2013,
+   "mileage": 274000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Świdnik",
+   "region": "Lubelskie",
+   "dist_km": 279,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/065pkvtgoscv-PL/image;s=400x300",
+   "created": "2026-12-10T11:35:46+01:00",
+   "valid_to": "2027-01-09T11:35:47+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 47153,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1177,
+     1251,
+     1301
+    ],
+    "r60": [
+     980,
+     1043,
+     1084
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-11T05:59:34+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "prev_price": null,
+   "missing_since": "2026-12-12T19:53:24+00:00"
+  },
+  {
+   "id": "olx-1112148395",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-auris-model-2014-bogata-opcja-biala-perla-CID5-ID1dgsBl.html",
+   "title": "Toyota Auris Model 2014* Bogata opcja* Biała perła",
+   "model": "Auris Hybrid",
+   "price": 37990,
+   "year": 2013,
+   "mileage": 212000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Bydgoszcz",
+   "region": "Kujawsko-pomorskie",
+   "dist_km": 327,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/ydtkc87g12502-PL/image;s=400x300",
+   "created": "2026-11-14T16:57:54+01:00",
+   "valid_to": "2026-12-14T16:56:50+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 47643,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1189,
+     1264,
+     1314
+    ],
+    "r60": [
+     991,
+     1053,
+     1095
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-20T17:02:27+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "prev_price": 38300,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1111970348",
@@ -29598,7 +29759,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-28T00:07:57+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -29635,45 +29796,8 @@
    },
    "budget": "out",
    "first_seen": "2026-11-23T00:59:00+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 37860
-  },
-  {
-   "id": "olx-1104474944",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/toyota-prius-1-8-hybrid-automat-navi-kamera-prezentacja-video-CID5-ID1cKgo0.html",
-   "title": "Toyota Prius+ 1.8 Hybrid Automat Navi Kamera Prezentacja Video!",
-   "model": "Prius+",
-   "price": 38900,
-   "year": 2012,
-   "mileage": 265541,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Garwolin",
-   "region": "Mazowieckie",
-   "dist_km": 256,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/nr6gasmsn1lc3-PL/image;s=400x300",
-   "created": "2026-10-12T18:04:59+02:00",
-   "valid_to": "2026-12-12T17:13:27+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 48553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1211,
-     1286,
-     1336
-    ],
-    "r60": [
-     1010,
-     1072,
-     1114
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-10-16T21:59:52+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 38900
   },
   {
    "id": "olx-1113166845",
@@ -29709,7 +29833,7 @@
    },
    "budget": "out",
    "first_seen": "2026-12-04T13:56:34+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 36500
   },
   {
@@ -29746,7 +29870,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -29783,7 +29907,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-13T19:57:06+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -29820,7 +29944,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 45990
   },
   {
@@ -29857,7 +29981,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-28T00:07:57+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 38000
   },
   {
@@ -29894,7 +30018,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -29931,8 +30055,83 @@
    },
    "budget": "out",
    "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 49360
+  },
+  {
+   "id": "olx-1117303501",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/lexus-ct-lexus-ct-200h-f-sport-1-8-hybrid-2012-r-zadbany-zarejestrowany-CID5-ID1dC5Gd.html",
+   "title": "Lexus CT Lexus CT 200h F-SPORT | 1.8 Hybrid | 2012 r. | Zadbany, Zarejestrowany",
+   "model": "Lexus CT",
+   "price": 43000,
+   "year": 2012,
+   "mileage": 357660,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Gdańsk",
+   "region": "Pomorskie",
+   "dist_km": 460,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/knfes8eowd0y1-PL/image;s=400x300",
+   "created": "2026-12-07T13:11:44+01:00",
+   "valid_to": "2027-01-06T12:10:55+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 52653,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1314,
+     1389,
+     1439
+    ],
+    "r60": [
+     1095,
+     1157,
+     1199
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-08T02:21:22+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1104474944",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/toyota-prius-1-8-hybrid-automat-navi-kamera-prezentacja-video-CID5-ID1cKgo0.html",
+   "title": "Toyota Prius+ 1.8 Hybrid Automat Navi Kamera Prezentacja Video!",
+   "model": "Prius+",
+   "price": 38900,
+   "year": 2012,
+   "mileage": 265541,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Garwolin",
+   "region": "Mazowieckie",
+   "dist_km": 256,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/nr6gasmsn1lc3-PL/image;s=400x300",
+   "created": "2026-10-12T18:04:59+02:00",
+   "valid_to": "2026-12-12T17:13:27+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 48553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1211,
+     1286,
+     1336
+    ],
+    "r60": [
+     1010,
+     1072,
+     1114
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-10-16T21:59:52+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "prev_price": 38900,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1111457845",
@@ -30046,44 +30245,6 @@
    "first_seen": "2026-11-28T00:07:57+00:00",
    "last_seen": "2026-12-09T18:04:43+00:00",
    "prev_price": 42777,
-   "missing_since": "2026-12-11T05:59:34+00:00"
-  },
-  {
-   "id": "olx-1117303501",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/lexus-ct-lexus-ct-200h-f-sport-1-8-hybrid-2012-r-zadbany-zarejestrowany-CID5-ID1dC5Gd.html",
-   "title": "Lexus CT Lexus CT 200h F-SPORT | 1.8 Hybrid | 2012 r. | Zadbany, Zarejestrowany",
-   "model": "Lexus CT",
-   "price": 43000,
-   "year": 2012,
-   "mileage": 357660,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Gdańsk",
-   "region": "Pomorskie",
-   "dist_km": 460,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/knfes8eowd0y1-PL/image;s=400x300",
-   "created": "2026-12-07T13:11:44+01:00",
-   "valid_to": "2027-01-06T12:10:55+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 52653,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1314,
-     1389,
-     1439
-    ],
-    "r60": [
-     1095,
-     1157,
-     1199
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-08T02:21:22+00:00",
-   "last_seen": "2026-12-09T18:04:43+00:00",
-   "prev_price": null,
    "missing_since": "2026-12-11T05:59:34+00:00"
   },
   {
@@ -31073,43 +31234,6 @@
    "missing_since": "2026-10-17T15:44:41+00:00"
   },
   {
-   "id": "olx-1111675957",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/lexus-ct-bialaperlatylko190tyskmfullserwisbezwypadkowysuperstan-CID5-ID1detHn.html",
-   "title": "Lexus CT BiałaPerla*Tylko190TysKm*FullSerwis*Bezwypadkowy*SuperStan*",
-   "model": "Lexus CT",
-   "price": 38999,
-   "year": 2011,
-   "mileage": 190480,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Ignatki",
-   "region": "Podlaskie",
-   "dist_km": 422,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/k1ai3i6et1ii-PL/image;s=400x300",
-   "created": "2026-11-12T13:24:54+01:00",
-   "valid_to": "2026-12-12T13:22:18+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 48652,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1214,
-     1289,
-     1339
-    ],
-    "r60": [
-     1012,
-     1074,
-     1116
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-12T16:54:47+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
    "id": "olx-1093041267",
    "src": "OLX",
    "url": "https://www.olx.pl/d/oferta/lexus-ct-1-8-136km-hybryda-lpg-kamera-navi-grzane-fotele-tempomat-klima-CID5-ID1bYhXR.html",
@@ -31143,7 +31267,7 @@
    },
    "budget": "out",
    "first_seen": "2026-10-16T22:04:25+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 40900
   },
   {
@@ -31180,45 +31304,8 @@
    },
    "budget": "out",
    "first_seen": "2026-11-13T19:57:06+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 39900
-  },
-  {
-   "id": "olx-1116755783",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/lexus-ct-CID5-ID1dzNc3.html",
-   "title": "Lexus CT",
-   "model": "Lexus CT",
-   "price": 35000,
-   "year": 2011,
-   "mileage": 222000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Radom",
-   "region": "Mazowieckie",
-   "dist_km": 195,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/duu5fv95j8942-PL/image;s=400x300",
-   "created": "2026-12-04T15:03:01+01:00",
-   "valid_to": "2027-01-03T14:01:21+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 44653,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1114,
-     1189,
-     1239
-    ],
-    "r60": [
-     928,
-     991,
-     1032
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-05T17:19:38+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
   },
   {
    "id": "olx-1114294162",
@@ -31254,82 +31341,8 @@
    },
    "budget": "out",
    "first_seen": "2026-11-25T14:39:17+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
-  },
-  {
-   "id": "olx-1085333152",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/lexus-ct-hybrid-136kmf-sportledfll-opcjapelny-serwisrej-pl-CID5-ID1brVJq.html",
-   "title": "Lexus CT *Hybrid 136KM*F-Sport*Led*Füll Opcja*Pełny Serwis*Rej.PL*",
-   "model": "Lexus CT",
-   "price": 54999,
-   "year": 2011,
-   "mileage": 182000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Legnica",
-   "region": "Dolnośląskie",
-   "dist_km": 227,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/t5x3akoaklbk1-PL/image;s=400x300",
-   "created": "2026-07-14T14:05:06+02:00",
-   "valid_to": "2026-12-13T09:19:00+01:00",
-   "business": true,
-   "koszt": {
-    "koszt": 64652,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1613,
-     1688,
-     1738
-    ],
-    "r60": [
-     1344,
-     1407,
-     1448
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-10-16T22:04:25+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1107148593",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/lexus-ct-lexus-ct200h-100-oryg-lakier-org-przebieg-pelna-historia-aso-CID5-ID1cWtWn.html",
-   "title": "Lexus CT Lexus CT200h | 100% Oryg. Lakier | Org. Przebieg | Pełna Historia ASO",
-   "model": "Lexus CT",
-   "price": 40000,
-   "year": 2011,
-   "mileage": 236000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Wrocław",
-   "region": "Dolnośląskie",
-   "dist_km": 175,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/n1mdgzl53ltb1-PL/image;s=400x300",
-   "created": "2026-10-23T12:28:48+02:00",
-   "valid_to": "2027-01-04T10:05:26+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 49653,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1239,
-     1314,
-     1364
-    ],
-    "r60": [
-     1032,
-     1095,
-     1136
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-10-23T13:37:03+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 41000
   },
   {
    "id": "olx-1113688950",
@@ -31365,8 +31378,119 @@
    },
    "budget": "out",
    "first_seen": "2026-11-20T17:02:27+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 36900
+  },
+  {
+   "id": "olx-1085333152",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/lexus-ct-hybrid-136kmf-sportledfll-opcjapelny-serwisrej-pl-CID5-ID1brVJq.html",
+   "title": "Lexus CT *Hybrid 136KM*F-Sport*Led*Füll Opcja*Pełny Serwis*Rej.PL*",
+   "model": "Lexus CT",
+   "price": 54999,
+   "year": 2011,
+   "mileage": 182000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Legnica",
+   "region": "Dolnośląskie",
+   "dist_km": 227,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/t5x3akoaklbk1-PL/image;s=400x300",
+   "created": "2026-07-14T14:05:06+02:00",
+   "valid_to": "2026-12-13T09:19:00+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 64652,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1613,
+     1688,
+     1738
+    ],
+    "r60": [
+     1344,
+     1407,
+     1448
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-10-16T22:04:25+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1116755783",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/lexus-ct-CID5-ID1dzNc3.html",
+   "title": "Lexus CT",
+   "model": "Lexus CT",
+   "price": 35000,
+   "year": 2011,
+   "mileage": 222000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Radom",
+   "region": "Mazowieckie",
+   "dist_km": 195,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/duu5fv95j8942-PL/image;s=400x300",
+   "created": "2026-12-04T15:03:01+01:00",
+   "valid_to": "2027-01-03T14:01:21+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 44653,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1114,
+     1189,
+     1239
+    ],
+    "r60": [
+     928,
+     991,
+     1032
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-05T17:19:38+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": null
+  },
+  {
+   "id": "olx-1107148593",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/lexus-ct-lexus-ct200h-100-oryg-lakier-org-przebieg-pelna-historia-aso-CID5-ID1cWtWn.html",
+   "title": "Lexus CT Lexus CT200h | 100% Oryg. Lakier | Org. Przebieg | Pełna Historia ASO",
+   "model": "Lexus CT",
+   "price": 40000,
+   "year": 2011,
+   "mileage": 236000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Wrocław",
+   "region": "Dolnośląskie",
+   "dist_km": 175,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/lhjjxoskihg41-PL/image;s=400x300",
+   "created": "2026-10-23T12:28:48+02:00",
+   "valid_to": "2027-01-04T10:05:26+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 49653,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1239,
+     1314,
+     1364
+    ],
+    "r60": [
+     1032,
+     1095,
+     1136
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-10-23T13:37:03+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 41000
   },
   {
    "id": "olx-1114012703",
@@ -31402,117 +31526,7 @@
    },
    "budget": "out",
    "first_seen": "2026-11-23T00:59:00+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": null
-  },
-  {
-   "id": "olx-1118457877",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/lexus-ct-luxury-line-CID5-ID1dGWZb.html",
-   "title": "Lexus CT Luxury Line",
-   "model": "Lexus CT",
-   "price": 44900,
-   "year": 2011,
-   "mileage": 177003,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Gdańsk",
-   "region": "Pomorskie",
-   "dist_km": 462,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/auxme8a7ri6b3-PL/image;s=400x300",
-   "created": "2026-12-12T00:58:47+01:00",
-   "valid_to": "2027-01-10T23:57:04+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 54553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1361,
-     1436,
-     1486
-    ],
-    "r60": [
-     1134,
-     1197,
-     1238
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-12-12T01:40:41+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00"
-  },
-  {
-   "id": "olx-1111518059",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/lexus-ct-lexus-ct200h-1-8hybryda-prestiz-CID5-ID1ddOCD.html",
-   "title": "Lexus CT Lexus Ct200h 1.8Hybryda  Prestiż",
-   "model": "Lexus CT",
-   "price": 42000,
-   "year": 2011,
-   "mileage": 197500,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Starachowice",
-   "region": "Świętokrzyskie",
-   "dist_km": 168,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/abq8jfzfhywo-PL/image;s=400x300",
-   "created": "2026-11-11T17:25:48+01:00",
-   "valid_to": "2026-12-26T16:24:25+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 51653,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1289,
-     1364,
-     1414
-    ],
-    "r60": [
-     1074,
-     1136,
-     1178
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-11-11T22:53:20+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
-   "prev_price": 44000
-  },
-  {
-   "id": "olx-1106444783",
-   "src": "OLX",
-   "url": "https://www.olx.pl/d/oferta/lexus-ct-jasne-wnetrze-aso-bardzo-ladny-CID5-ID1cSvPB.html",
-   "title": "Lexus CT jasne wnętrze, aso, bardzo ładny",
-   "model": "Lexus CT",
-   "price": 34900,
-   "year": 2011,
-   "mileage": 263000,
-   "fuel": "CNG i Hybryda",
-   "lpg": false,
-   "city": "Poznań",
-   "region": "Wielkopolskie",
-   "dist_km": 280,
-   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/4ercv7zyupid3-PL/image;s=400x300",
-   "created": "2026-10-21T12:43:42+02:00",
-   "valid_to": "2026-12-23T13:46:24+01:00",
-   "business": false,
-   "koszt": {
-    "koszt": 44553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     1112,
-     1187,
-     1236
-    ],
-    "r60": [
-     926,
-     989,
-     1030
-    ]
-   },
-   "budget": "out",
-   "first_seen": "2026-10-21T13:58:22+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": null
   },
   {
@@ -31549,8 +31563,158 @@
    },
    "budget": "out",
    "first_seen": "2026-10-25T19:09:39+00:00",
-   "last_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
    "prev_price": 36390
+  },
+  {
+   "id": "olx-1111518059",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/lexus-ct-lexus-ct200h-1-8hybryda-prestiz-CID5-ID1ddOCD.html",
+   "title": "Lexus CT Lexus Ct200h 1.8Hybryda  Prestiż",
+   "model": "Lexus CT",
+   "price": 42000,
+   "year": 2011,
+   "mileage": 197500,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Starachowice",
+   "region": "Świętokrzyskie",
+   "dist_km": 168,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/abq8jfzfhywo-PL/image;s=400x300",
+   "created": "2026-11-11T17:25:48+01:00",
+   "valid_to": "2026-12-26T16:24:25+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 51653,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1289,
+     1364,
+     1414
+    ],
+    "r60": [
+     1074,
+     1136,
+     1178
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-11T22:53:20+00:00",
+   "last_seen": "2026-12-12T19:53:24+00:00",
+   "prev_price": 44000
+  },
+  {
+   "id": "olx-1111675957",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/lexus-ct-bialaperlatylko190tyskmfullserwisbezwypadkowysuperstan-CID5-ID1detHn.html",
+   "title": "Lexus CT BiałaPerla*Tylko190TysKm*FullSerwis*Bezwypadkowy*SuperStan*",
+   "model": "Lexus CT",
+   "price": 38999,
+   "year": 2011,
+   "mileage": 190480,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Ignatki",
+   "region": "Podlaskie",
+   "dist_km": 422,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/k1ai3i6et1ii-PL/image;s=400x300",
+   "created": "2026-11-12T13:24:54+01:00",
+   "valid_to": "2026-12-12T13:22:18+01:00",
+   "business": true,
+   "koszt": {
+    "koszt": 48652,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1214,
+     1289,
+     1339
+    ],
+    "r60": [
+     1012,
+     1074,
+     1116
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-11-12T16:54:47+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "prev_price": null,
+   "missing_since": "2026-12-12T19:53:24+00:00"
+  },
+  {
+   "id": "olx-1118457877",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/lexus-ct-luxury-line-CID5-ID1dGWZb.html",
+   "title": "Lexus CT Luxury Line",
+   "model": "Lexus CT",
+   "price": 44900,
+   "year": 2011,
+   "mileage": 177003,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Gdańsk",
+   "region": "Pomorskie",
+   "dist_km": 462,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/auxme8a7ri6b3-PL/image;s=400x300",
+   "created": "2026-12-12T00:58:47+01:00",
+   "valid_to": "2027-01-10T23:57:04+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 54553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1361,
+     1436,
+     1486
+    ],
+    "r60": [
+     1134,
+     1197,
+     1238
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-12-12T01:40:41+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "missing_since": "2026-12-12T19:53:24+00:00"
+  },
+  {
+   "id": "olx-1106444783",
+   "src": "OLX",
+   "url": "https://www.olx.pl/d/oferta/lexus-ct-jasne-wnetrze-aso-bardzo-ladny-CID5-ID1cSvPB.html",
+   "title": "Lexus CT jasne wnętrze, aso, bardzo ładny",
+   "model": "Lexus CT",
+   "price": 34900,
+   "year": 2011,
+   "mileage": 263000,
+   "fuel": "CNG i Hybryda",
+   "lpg": false,
+   "city": "Poznań",
+   "region": "Wielkopolskie",
+   "dist_km": 280,
+   "img": "https://ireland.apollo.olxcdn.com:443/v1/files/4ercv7zyupid3-PL/image;s=400x300",
+   "created": "2026-10-21T12:43:42+02:00",
+   "valid_to": "2026-12-23T13:46:24+01:00",
+   "business": false,
+   "koszt": {
+    "koszt": 44553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     1112,
+     1187,
+     1236
+    ],
+    "r60": [
+     926,
+     989,
+     1030
+    ]
+   },
+   "budget": "out",
+   "first_seen": "2026-10-21T13:58:22+00:00",
+   "last_seen": "2026-12-12T01:40:41+00:00",
+   "prev_price": null,
+   "missing_since": "2026-12-12T19:53:24+00:00"
   },
   {
    "id": "olx-1116965175",
