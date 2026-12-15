@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-14T23:27:26+00:00",
+ "generated_at": "2026-12-15T13:32:41+00:00",
  "source": "OTOMOTO (scraper)",
  "count": 82,
  "cost_model": {
@@ -79,7 +79,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-03T05:38:05+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": 20000
   },
   {
@@ -420,7 +420,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-11T08:43:49+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": 25900
   },
   {
@@ -684,7 +684,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-26T15:49:08+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": null
   },
   {
@@ -721,7 +721,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-06T14:44:47+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": 17500
   },
   {
@@ -758,7 +758,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-02T00:23:35+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": null
   },
   {
@@ -796,7 +796,8 @@
    "budget": "in",
    "first_seen": "2026-11-26T15:49:08+00:00",
    "last_seen": "2026-12-14T23:27:26+00:00",
-   "prev_price": 20000
+   "prev_price": 20000,
+   "missing_since": "2026-12-15T13:32:41+00:00"
   },
   {
    "id": "oto-6151702621",
@@ -1103,43 +1104,6 @@
    "missing_since": "2026-10-19T11:18:09+00:00"
   },
   {
-   "id": "oto-6151931053",
-   "src": "OTOMOTO",
-   "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6IkSip.html",
-   "title": "Toyota Prius 1.8 HSD Sol",
-   "model": "Prius",
-   "price": 21900,
-   "year": 2010,
-   "mileage": 418000,
-   "fuel": "hybrid",
-   "lpg": false,
-   "city": "",
-   "region": "",
-   "dist_km": null,
-   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImtoY3gyNDAzdnRyNjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.OmJ2qsxsbwZmBzpcCt0RpoZcZ69V5GLa8D9emPWRWzs/image;s=400x300",
-   "created": "2026-12-13T10:04:00Z",
-   "valid_to": null,
-   "business": false,
-   "koszt": {
-    "koszt": 31553,
-    "lpg_doliczone": 5000,
-    "r48": [
-     787,
-     862,
-     912
-    ],
-    "r60": [
-     656,
-     718,
-     760
-    ]
-   },
-   "budget": "in",
-   "first_seen": "2026-11-28T14:33:39+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
-   "prev_price": null
-  },
-  {
    "id": "oto-6151980591",
    "src": "OTOMOTO",
    "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6Il5bp.html",
@@ -1173,7 +1137,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-01T07:58:05+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": null
   },
   {
@@ -1210,7 +1174,7 @@
    },
    "budget": "in",
    "first_seen": "2026-11-18T23:38:26+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": 19000
   },
   {
@@ -1247,8 +1211,45 @@
    },
    "budget": "in",
    "first_seen": "2026-11-18T23:38:26+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": 19000
+  },
+  {
+   "id": "oto-6151931053",
+   "src": "OTOMOTO",
+   "url": "https://www.otomoto.pl/osobowe/oferta/toyota-prius-ID6IkSip.html",
+   "title": "Toyota Prius 1.8 HSD Sol",
+   "model": "Prius",
+   "price": 21900,
+   "year": 2010,
+   "mileage": 418000,
+   "fuel": "hybrid",
+   "lpg": false,
+   "city": "",
+   "region": "",
+   "dist_km": null,
+   "img": "https://ireland.apollo.olxcdn.com/v1/files/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJmbiI6ImtoY3gyNDAzdnRyNjItT1RPTU9UT1BMIiwidyI6W3siZm4iOiJ3ZzRnbnFwNnkxZi1PVE9NT1RPUEwiLCJzIjoiMTYiLCJhIjoiMCIsInAiOiIxMCwtMTAifV19.OmJ2qsxsbwZmBzpcCt0RpoZcZ69V5GLa8D9emPWRWzs/image;s=400x300",
+   "created": "2026-12-13T10:04:00Z",
+   "valid_to": null,
+   "business": false,
+   "koszt": {
+    "koszt": 31553,
+    "lpg_doliczone": 5000,
+    "r48": [
+     787,
+     862,
+     912
+    ],
+    "r60": [
+     656,
+     718,
+     760
+    ]
+   },
+   "budget": "in",
+   "first_seen": "2026-11-28T14:33:39+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
+   "prev_price": null
   },
   {
    "id": "oto-6150296965",
@@ -1284,7 +1285,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-04T06:23:20+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": 22500
   },
   {
@@ -1321,7 +1322,7 @@
    },
    "budget": "in",
    "first_seen": "2026-12-07T17:35:07+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": null
   },
   {
@@ -1358,7 +1359,7 @@
    },
    "budget": "in",
    "first_seen": "2026-10-17T10:25:30+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": 23999
   },
   {
@@ -1774,7 +1775,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-05T14:45:02+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": null
   },
   {
@@ -2000,7 +2001,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-09T02:58:26+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": null
   },
   {
@@ -2531,7 +2532,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-05T00:14:20+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": null
   },
   {
@@ -2568,7 +2569,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-13T20:23:56+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": null
   },
   {
@@ -2605,7 +2606,7 @@
    },
    "budget": "near",
    "first_seen": "2026-12-05T00:14:20+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": null
   },
   {
@@ -2642,7 +2643,7 @@
    },
    "budget": "near",
    "first_seen": "2026-11-16T14:02:27+00:00",
-   "last_seen": "2026-12-14T23:27:26+00:00",
+   "last_seen": "2026-12-15T13:32:41+00:00",
    "prev_price": null
   },
   {
